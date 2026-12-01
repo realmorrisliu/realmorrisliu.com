@@ -19,6 +19,7 @@ const now = defineCollection({
   type: "content",
   schema: z.object({
     summary: z.string(),
+    homeSummary: z.string().optional(),
     lastUpdated: z.coerce.date(),
     title: z.string().default("Now"),
     description: z.string().optional(),
