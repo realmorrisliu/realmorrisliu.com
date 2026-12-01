@@ -9,10 +9,10 @@
     "title": "So Far",
     "meta": {
       "title": "Morris Liu - Systems Builder & Engineering Leader",
-      "description": "Morris Liu's technical journey across CAD and computer graphics, Rust systems, AI infrastructure, agent runtimes, and engineering leadership. Returning to EverXYZ while continuing Alan and open-source Rust tooling."
+      "description": "Morris Liu's technical journey across CAD and computer graphics, Rust systems, AI infrastructure, agent runtimes, and engineering leadership. CTO at EverCraft (formerly EverXYZ), while continuing Alan, Slowpage, M3, and open-source Rust tooling."
     },
     "resumeSummary": "Engineering Leader & Systems Builder • Built enterprise CAD and AI platforms from zero, scaled engineering teams from 2 to 20, and now returning to CAD and computer graphics while developing Alan as a Plan 9-inspired personal computing environment",
-    "description": "I build systems in Rust and lead teams. Right now I am returning to EverXYZ to rebuild the technical team around CAD and computer graphics, while continuing Alan as a long-term exploration of programmable personal computing. This page captures the journey so far—the work, the projects, and the lessons learned.",
+    "description": "I build systems in Rust and lead teams. Right now I am CTO at EverCraft (formerly EverXYZ), rebuilding the technical team around CAD and computer graphics, while continuing Alan as a long-term exploration of programmable personal computing, alongside Slowpage and M3. This page captures the journey so far—the work, the projects, and the lessons learned.",
     "nav": [
       { "id": "work", "label": "Work", "href": "#work" },
       { "id": "education", "label": "Education", "href": "#education" },
@@ -28,7 +28,7 @@
         {
           "year": "2026",
           "title": "CTO",
-          "company": "EverXYZ",
+          "company": "EverCraft (formerly EverXYZ)",
           "period": "2026 - Present",
           "description": "Returning to rebuild a small, technically strong team around CAD and computer graphics. The product direction remains, but its strategy and architecture are being reconsidered from first principles.",
           "showInPdf": true
@@ -212,20 +212,29 @@
             "showInPdf": true
           },
           {
+            "title": "Slowpage",
+            "description": "Agent-native PDF and EPUB reader for macOS, written in Rust on NSH. The goal is Apple Books-level reading UX with first-class hooks for agents.",
+            "websiteUrl": "https://slowpage.app",
+            "githubUrl": "https://github.com/thinksmart-systems/slowpage",
+            "showInPdf": false
+          },
+          {
+            "title": "M3",
+            "description": "The research instrument for patient investors — local-first US equity lakehouse, deterministic SEC EDGAR XBRL accounting in Rust, and adversarial research on macOS.",
+            "websiteUrl": "https://m3.thinksmart.systems",
+            "githubUrl": "https://github.com/thinksmart-systems/m3",
+            "showInPdf": false
+          },
+          {
             "title": "openrouter-rs",
-            "description": "Type-safe Rust SDK for OpenRouter.ai. The 0.8.x line automatically checks drift against the official API, and includes domain-oriented clients, unified stream events, typed tool calling, and openrouter-cli for account and usage management.",
+            "description": "Type-safe, async Rust SDK for the OpenRouter API, with typed requests, streaming, tool calling, and access to OpenRouter's model, usage, and management APIs. A companion CLI, openrouter-cli, covers terminal and automation workflows.",
             "githubUrl": "https://github.com/realmorrisliu/openrouter-rs",
             "showInPdf": true
           },
           {
             "title": "Founders Fight Club",
-            "description": "A satirical 2D pixel fighting game built with Godot 4, featuring Silicon Valley founders as playable characters. 16-character roster with unique signature moves, full combat system (combos, guard counters, throw techs), training mode, and an AI-powered art generation pipeline. Dual language support (EN/ZH).",
-            "showInPdf": false
-          },
-          {
-            "title": "funcall",
-            "description": "A lightweight Rust library that transforms regular functions into dynamically callable JSON tools with a single `#[funcall]` macro. Minimal boilerplate, type-safe serialization, and runtime function invocation by name.",
-            "githubUrl": "https://github.com/realmorrisliu/funcall",
+            "description": "A 2D pixel-art Smash-style platform fighter set in a Silicon Valley founders brawl, built with Godot 4.5.1. Local versus and versus CPU, plus training and a story sequence. UI is bilingual (Chinese and English).",
+            "githubUrl": "https://github.com/realmorrisliu/founders-fight-club",
             "showInPdf": false
           },
           {

@@ -9,10 +9,10 @@
     "title": "我这辈子活到现在",
     "meta": {
       "title": "Morris Liu - 系统构建者 & 工程负责人",
-      "description": "Morris Liu 的技术历程：CAD 与计算机图形学、Rust 系统、AI 基础设施、Agent Runtime 和工程管理。正在回归 EverXYZ，同时继续构建 Alan 和开源 Rust 工具。"
+      "description": "Morris Liu 的技术历程：CAD 与计算机图形学、Rust 系统、AI 基础设施、Agent Runtime 和工程管理。现任 EverCraft（前 EverXYZ）CTO，同时继续构建 Alan、Slowpage、M3 和开源 Rust 工具。"
     },
     "resumeSummary": "工程负责人及系统构建者 • 从零构建企业级 CAD 与 AI 平台，带领工程团队从 2 人扩展至 20 人，如今回归 CAD 与计算机图形学，同时把 Alan 做成受 Plan 9 启发的个人计算环境",
-    "description": "我用 Rust 写系统，也带团队。现在正回归 EverXYZ，围绕 CAD 与计算机图形学重新搭建技术团队，同时继续把 Alan 作为可编程个人计算的长期探索。这页面记录了我这些年的经历——踩过的坑，做过的项目，还有一路学到的东西。",
+    "description": "我用 Rust 写系统，也带团队。现在在 EverCraft（前 EverXYZ）担任 CTO，围绕 CAD 与计算机图形学重新搭建技术团队，同时继续把 Alan 作为可编程个人计算的长期探索，并继续 Slowpage 和 M3。这页面记录了我这些年的经历——踩过的坑，做过的项目，还有一路学到的东西。",
     "nav": [
       { "id": "work", "label": "工作经历", "href": "#work" },
       { "id": "education", "label": "教育经历", "href": "#education" },
@@ -28,9 +28,9 @@
         {
           "year": "2026",
           "title": "CTO",
-          "company": "EverXYZ",
+          "company": "EverCraft（前 EverXYZ）",
           "period": "2026年 - 至今",
-          "description": "回归 EverXYZ，重新搭建一支规模克制、技术密度高的团队，继续做 CAD 与计算机图形学。产品大方向不变，但具体策略和技术架构会从第一性原理重新设计。",
+          "description": "回归 EverCraft（前 EverXYZ），重新搭建一支规模克制、技术密度高的团队，继续做 CAD 与计算机图形学。产品大方向不变，但具体策略和技术架构会从第一性原理重新设计。",
           "showInPdf": true
         },
         {
@@ -212,20 +212,29 @@
             "showInPdf": true
           },
           {
+            "title": "Slowpage",
+            "description": "面向 Agent 的 macOS PDF / EPUB 阅读器，用 Rust 写在 NSH 上。目标是接近 Apple Books 的阅读体验，同时给 Agent 留好接口。",
+            "websiteUrl": "https://slowpage.app",
+            "githubUrl": "https://github.com/thinksmart-systems/slowpage",
+            "showInPdf": false
+          },
+          {
+            "title": "M3",
+            "description": "写给有耐心的投资者的研究工具：本地优先的美股数据湖，用 Rust 做确定的 SEC EDGAR XBRL 会计核算，并在 macOS 上做对抗式研究。",
+            "websiteUrl": "https://m3.thinksmart.systems",
+            "githubUrl": "https://github.com/thinksmart-systems/m3",
+            "showInPdf": false
+          },
+          {
             "title": "openrouter-rs",
-            "description": "为 OpenRouter.ai 打造的类型安全 Rust SDK。0.8.x 版本开始可以自动检查与官方 API 的差异，提供领域导向的客户端 API、统一流事件、类型安全的工具调用，以及用于账户与用量管理的 openrouter-cli。",
+            "description": "类型安全的异步 OpenRouter Rust SDK，提供类型化请求、流式输出、工具调用，以及 OpenRouter 的模型、用量和管理 API。配套的 openrouter-cli 用于终端和自动化。",
             "githubUrl": "https://github.com/realmorrisliu/openrouter-rs",
             "showInPdf": true
           },
           {
             "title": "Founders Fight Club",
-            "description": "用 Godot 4 开发的讽刺风格 2D 像素格斗游戏，硅谷创始人作为可操控角色。16 个启动角色各有独特签名技能，完整的战斗系统（连击、格挡反击、投掷技防），训练模式，以及 AI 驱动的美术生成管线。支持中英双语。",
-            "showInPdf": false
-          },
-          {
-            "title": "funcall",
-            "description": "一个轻量级的 Rust 库，只需要一个 `#[funcall]` 宏就能把普通函数转换成可动态调用的 JSON 工具。最少的样板代码、类型安全的序列化，以及按名称的运行时函数调用。",
-            "githubUrl": "https://github.com/realmorrisliu/funcall",
+            "description": "用 Godot 4.5.1 做的 2D 像素、类 Smash 平台格斗，背景是硅谷创始人混战。支持本地对战和打 CPU，另有训练和剧情。界面中英双语。",
+            "githubUrl": "https://github.com/realmorrisliu/founders-fight-club",
             "showInPdf": false
           },
           {
