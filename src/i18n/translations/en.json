@@ -212,20 +212,29 @@
             "showInPdf": true
           },
           {
+            "title": "Slowpage",
+            "description": "Agent-native PDF and EPUB reader for macOS, written in Rust on NSH. The goal is Apple Books-level reading UX with first-class hooks for agents.",
+            "websiteUrl": "https://slowpage.app",
+            "githubUrl": "https://github.com/thinksmart-systems/slowpage",
+            "showInPdf": true
+          },
+          {
+            "title": "M3",
+            "description": "The research instrument for patient investors — local-first US equity lakehouse, deterministic SEC EDGAR XBRL accounting in Rust, and adversarial research on macOS.",
+            "websiteUrl": "https://m3.thinksmart.systems",
+            "githubUrl": "https://github.com/thinksmart-systems/m3",
+            "showInPdf": true
+          },
+          {
             "title": "openrouter-rs",
-            "description": "Type-safe Rust SDK for OpenRouter.ai. The 0.8.x line automatically checks drift against the official API, and includes domain-oriented clients, unified stream events, typed tool calling, and openrouter-cli for account and usage management.",
+            "description": "Type-safe, async Rust SDK for the OpenRouter API, with typed requests, streaming, tool calling, and access to OpenRouter's model, usage, and management APIs. A companion CLI, openrouter-cli, covers terminal and automation workflows.",
             "githubUrl": "https://github.com/realmorrisliu/openrouter-rs",
             "showInPdf": true
           },
           {
             "title": "Founders Fight Club",
-            "description": "A satirical 2D pixel fighting game built with Godot 4, featuring Silicon Valley founders as playable characters. 16-character roster with unique signature moves, full combat system (combos, guard counters, throw techs), training mode, and an AI-powered art generation pipeline. Dual language support (EN/ZH).",
-            "showInPdf": false
-          },
-          {
-            "title": "funcall",
-            "description": "A lightweight Rust library that transforms regular functions into dynamically callable JSON tools with a single `#[funcall]` macro. Minimal boilerplate, type-safe serialization, and runtime function invocation by name.",
-            "githubUrl": "https://github.com/realmorrisliu/funcall",
+            "description": "A 2D pixel-art Smash-style platform fighter set in a Silicon Valley founders brawl, built with Godot 4.5.1. Local versus and versus CPU, plus training and a story sequence. UI is bilingual (Chinese and English).",
+            "githubUrl": "https://github.com/realmorrisliu/founders-fight-club",
             "showInPdf": false
           },
           {

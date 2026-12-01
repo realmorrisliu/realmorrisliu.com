@@ -212,20 +212,29 @@
             "showInPdf": true
           },
           {
+            "title": "Slowpage",
+            "description": "面向 Agent 的 macOS PDF / EPUB 阅读器，用 Rust 写在 NSH 上。目标是接近 Apple Books 的阅读体验，同时给 Agent 留好接口。",
+            "websiteUrl": "https://slowpage.app",
+            "githubUrl": "https://github.com/thinksmart-systems/slowpage",
+            "showInPdf": true
+          },
+          {
+            "title": "M3",
+            "description": "写给有耐心的投资者的研究工具：本地优先的美股数据湖，用 Rust 做确定的 SEC EDGAR XBRL 会计核算，并在 macOS 上做对抗式研究。",
+            "websiteUrl": "https://m3.thinksmart.systems",
+            "githubUrl": "https://github.com/thinksmart-systems/m3",
+            "showInPdf": true
+          },
+          {
             "title": "openrouter-rs",
-            "description": "为 OpenRouter.ai 打造的类型安全 Rust SDK。0.8.x 版本开始可以自动检查与官方 API 的差异，提供领域导向的客户端 API、统一流事件、类型安全的工具调用，以及用于账户与用量管理的 openrouter-cli。",
+            "description": "类型安全的异步 OpenRouter Rust SDK，提供类型化请求、流式输出、工具调用，以及 OpenRouter 的模型、用量和管理 API。配套的 openrouter-cli 用于终端和自动化。",
             "githubUrl": "https://github.com/realmorrisliu/openrouter-rs",
             "showInPdf": true
           },
           {
             "title": "Founders Fight Club",
-            "description": "用 Godot 4 开发的讽刺风格 2D 像素格斗游戏，硅谷创始人作为可操控角色。16 个启动角色各有独特签名技能，完整的战斗系统（连击、格挡反击、投掷技防），训练模式，以及 AI 驱动的美术生成管线。支持中英双语。",
-            "showInPdf": false
-          },
-          {
-            "title": "funcall",
-            "description": "一个轻量级的 Rust 库，只需要一个 `#[funcall]` 宏就能把普通函数转换成可动态调用的 JSON 工具。最少的样板代码、类型安全的序列化，以及按名称的运行时函数调用。",
-            "githubUrl": "https://github.com/realmorrisliu/funcall",
+            "description": "用 Godot 4.5.1 做的 2D 像素、类 Smash 平台格斗，背景是硅谷创始人混战。支持本地对战和打 CPU，另有训练和剧情。界面中英双语。",
+            "githubUrl": "https://github.com/realmorrisliu/founders-fight-club",
             "showInPdf": false
           },
           {
