@@ -176,10 +176,10 @@
     "targetYear": 2026,
     "evidenceCutoff": "2026-10-10",
     "residentPerspective": "local_citizen_ordinary_resident_median_income_usual_coverage",
-    "conditionalCaseCount": 133,
+    "conditionalCaseCount": 135,
     "completeConditionalCaseCount": 28,
-    "partialCaseCount": 105,
-    "unassessedCount": 8898,
+    "partialCaseCount": 107,
+    "unassessedCount": 8896,
     "retainedCount": 9031,
     "supportedExclusionCount": 0,
     "statusCounts": {
@@ -970,8 +970,18 @@
       "sha256": "2f32621bdcb34e01726342016f31bc52aa6a2c2f1569652a0d1e14697f8548b2",
       "provenance": "cci-gottingen-priority-review.md",
       "provenanceSha256": "110f464461e9fd0695b5acf60a720e4b85dbbe4f0326bc532edc28e599ddf798"
+    },
+    "cci-local-2026-sassari-case.json": {
+      "sha256": "5bc85380c5fcd4c59ef174ac7547f6dc51d45b66cfe5e33f66056148919ed676",
+      "provenance": "cci-sassari-priority-review.md",
+      "provenanceSha256": "dd921eb53f64871af0e5e51e6b7bb3df32a2a7e7408f1c6ff8ddc0f4b8bbb4e1"
+    },
+    "cci-local-2026-lubin-case.json": {
+      "sha256": "4b69748a8f686e810b25bfd30fd2ea532e3b17737468dcd6b135f79112d8f8ea",
+      "provenance": "cci-lubin-priority-review.md",
+      "provenanceSha256": "7598821382704661972d986714afabe9a7f0ef1f997afb2a75d9a42a39f2fdde"
     }
   },
-  "scriptSha256": "3e2d85c2103354f26a3ab326716a95f7f0b2cc8b4db292f4e4a6a9e05308785a",
-  "csvSha256": "3f8c2c4972a9dabac125ce418f2a946e8c96066ba3367ea8ee13bd54c126313c"
+  "scriptSha256": "8bc6d29b022da5838f462beda154a4751ef96f036895d22563dacaa701345a00",
+  "csvSha256": "ea3897b7fb4a46fa19b49b1aff1c02e282d7057370a04a72810c185aaf58d453"
 }

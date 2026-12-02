@@ -143,6 +143,8 @@ import luton from "../../docs/data/cci-local-2026-luton-case.json";
 import trondheim from "../../docs/data/cci-local-2026-trondheim-case.json";
 import warsaw from "../../docs/data/cci-local-2026-warsaw-case.json";
 import gottingen from "../../docs/data/cci-local-2026-gottingen-case.json";
+import sassari from "../../docs/data/cci-local-2026-sassari-case.json";
+import lubin from "../../docs/data/cci-local-2026-lubin-case.json";
 import rankAudit from "../../docs/data/cci-local-2026-rank-audit.json";
 import { cciCopy } from "@/cci/copy";
 import { DIMENSIONS } from "@/cci/model";
@@ -290,8 +292,12 @@ const cases = [
   trondheim,
   warsaw,
   gottingen,
+  sassari,
+  lubin,
 ];
 const caseNamesZh: Record<number, string> = {
+  [sassari.candidateId]: "萨萨里参考功能区",
+  [lubin.candidateId]: "卢宾参考功能区",
   [gottingen.candidateId]: "哥廷根参考功能区",
   [warsaw.candidateId]: "华沙参考功能区",
   [trondheim.candidateId]: "特隆赫姆参考功能区",
@@ -531,6 +537,22 @@ const rows = [
   ],
 ] as const;
 const caseNotes: Record<number, string[]> = {
+  [sassari.candidateId]: [
+    zh
+      ? "萨萨里大学医院延长放疗班次，把每日治疗次数从 27 次提高到 31 次。院方在 2026 年 6 月仍报告部分患者的等待超过临床适宜时间。医疗判断取决于这种延误到证据截止时是否仍影响需要治疗的当地居民。"
+      : "Sassari University Hospital extended radiotherapy shifts and increased daily treatments from 27 to 31. In June 2026 it still reported that some patients waited beyond the clinically appropriate time. The medical judgment depends on whether those delays continued to affect local residents who needed treatment at the cutoff.",
+    zh
+      ? "当地门诊持续随访约 250 名在撒丁岛或意大利本土接受器官移植的患者。符合条件的患者可通过国家卫生服务免费接受移植手术；回到当地后的交通、家庭照护和部分补助的资格，仍会影响个人实际负担。按已判四维计算，八维总分的数学范围为 27–77。"
+      : "A local clinic follows about 250 patients who received organ transplants in Sardinia or on the Italian mainland. Eligible patients can receive transplant surgery free through the national health service. Travel, family care and eligibility for local support still affect household costs. Holding the four assessed dimensions fixed gives an arithmetic range of 27–77.",
+  ],
+  [lubin.candidateId]: [
+    zh
+      ? "波兰卢宾的社会援助中心记录了餐食、居家照护和住宿补助的实际交付。2025 年获批的 106 笔供热补助到 2026 年第一季度才发放。资源判断取决于这些服务与供给能否代表当地中等收入居民通常可获得的帮助。"
+      : "Lubin’s social assistance centre documented meals, home care and residential care subsidies. The 106 heating vouchers approved in 2025 were paid in the first quarter of 2026. The resource judgment depends on how well these services and supplies represent access for a local household on a median income.",
+    zh
+      ? "当地有急性心脏病治疗和公共照护。9 名转往外市住宿照护的居民中，6 人当年入住；其余 3 人后续获得何种照护仍未知。如果转介等待和家庭负担对通常居民仍有重要影响，医疗维度也有取 40 的依据。采用医疗 60 时，总分的数学范围为 30–80；改取 40 时为 27–77。"
+      : "Acute cardiac treatment and publicly supported care were available locally. Of nine residents referred out of town for residential care, six were admitted that year. The subsequent care of the other three is unknown. A medical score of 40 is also defensible if referral delays and household care costs remained substantial for ordinary residents. The arithmetic range is 30–80 with medical care at 60, or 27–77 at 40.",
+  ],
   [gottingen.candidateId]: [
     zh
       ? "哥廷根防护／制度／专项转化／技术条件60、医疗40；安全、资源、退出未知。贡献36，数学域36—71，无完整总分。复核将防护未知改60：真实水热供给、双来源与全天救援支持有限普通保护；地域、主要自然暴露代表和延续桥可撤。"
@@ -1689,7 +1711,7 @@ const caseReviewLinks: Record<number, { href: string; label: string }> = {
       {zh ? "全球 Top 32 研究进展" : "Global Top 32 research progress"}
     </h2>
     <p class="research-date">
-      {zh ? "研究更新" : "Research update"} · <time datetime="2026-10-17">2026-10-17</time>
+      {zh ? "研究更新" : "Research update"} · <time datetime="2026-12-02">2026-12-02</time>
     </p>
   </div>
   <div class="research-overview">
@@ -1707,6 +1729,31 @@ const caseReviewLinks: Record<number, { href: string; label: string }> = {
             ? `本区独立于上方历史发布。候选范围为 ${n(coverage.candidateCount)} 个功能城市区；条件性案例和局部证据关联均不表示已取得全球排名资格。`
             : `Separate from the historical release above. The scope includes ${n(coverage.candidateCount)} functional urban areas; conditional cases and partial evidence links do not establish global ranking eligibility.`
         }
+      </p>
+      <p class="research-note">
+        {zh ? "本轮新增" : "This review adds"}
+        <a href="#research-case-1508">{zh ? "萨萨里" : "Sassari"}</a>
+        {zh ? "和" : "and"}
+        <a href="#research-case-1001">{zh ? "卢宾" : "Lubin"}</a>{zh ? "。" : ". "}
+        <a
+          href="https://github.com/realmorrisliu/realmorrisliu.com/blob/main/docs/cci-gss-comparison-2026-12.md"
+        >
+          {
+            zh
+              ? "南京的安全维持条件 60，悉尼和比得哥什仍待定"
+              : "Nanjing retains a conditional safety score of 60. Sydney and Bydgoszcz remain unresolved."
+          }
+        </a>
+        {" · "}
+        <a
+          href="https://github.com/realmorrisliu/realmorrisliu.com/blob/main/docs/cci-wuhan-lon-followup-2026-12.md"
+        >
+          {
+            zh
+              ? "武汉移植治疗报销后的家庭负担仍待定"
+              : "Household costs after transplant reimbursement remain unresolved in Wuhan."
+          }
+        </a>
       </p>
       <p class="research-note">
         {
@@ -2137,8 +2184,8 @@ const caseReviewLinks: Record<number, { href: string; label: string }> = {
       <p>
         {
           zh
-            ? `先按同一规则评分，再验证入围边界；不必等所有数据完美，但需要解释入围者为何排在其他候选之前。当前只有 ${n(screening.completeConditionalCaseCount)} 份完整条件评分，尚不满足任何前 32 发布条件。`
-            : `Apply the same scoring rules, then test the shortlist boundary. Perfect data are not required, but inclusion must be justified against competing candidates. Only ${n(screening.completeConditionalCaseCount)} complete conditional assessments are currently available; none of the Top 32 publication conditions is met.`
+            ? `目前有 ${n(screening.completeConditionalCaseCount)} 个城市完成八维条件评价。可以发布哪种范围的榜单，取决于已评价城市的可比性，以及其他候选是否仍可能改变入围结果。`
+            : `All eight dimensions have conditional scores for ${n(screening.completeConditionalCaseCount)} cities. The scope of a published ranking depends on how consistently those cities were assessed and whether other candidates could change the shortlist.`
         }
       </p>
       <ol>

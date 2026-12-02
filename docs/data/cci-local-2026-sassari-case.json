@@ -1,0 +1,751 @@
+{
+  "status": "real_conditional_calibration_case_not_ranking",
+  "candidateId": 1508,
+  "name": "Sassari reference functional area",
+  "sourceName": "Sassari",
+  "countryIso": "ITA",
+  "targetYear": 2026,
+  "evidenceCutoff": "2026-10-10",
+  "retrievedOn": "2026-10-17",
+  "residentPerspective": "local_citizen_ordinary_resident_median_income_usual_coverage",
+  "residentEligibility": "Clinical condition/fitness/referral and usual effective coverage remain specific; no fixed CCI age or assumption all patients enter private care.",
+  "boundaryVersion": "GHS-FUA R2019A",
+  "researchFrozenInputCommit": "04523c6938337413bab47a99b762a6bcd2975612",
+  "fixedInputCases": 132,
+  "fixedInputComplete": 28,
+  "reviewedOn": "2026-12-02",
+  "evidenceReview": "cci-sassari-priority-review.md",
+  "boundaryReview": "cci-sassari-priority-review.md",
+  "dimensions": [
+    {
+      "id": "PCS",
+      "score": null,
+      "weight": 15,
+      "rationale": "尚未形成Sassari主要自然危险与实际适配防护的普通净方向。",
+      "assumption": "S02是原水管维修、储水/替代源及分区计划，不能冒暴雨/野火/高温下实战防护。S12题为风险，实际是腐败风险2025–27计划，不是自然灾害报告，目标100%不当实测率。未由低模型危险、行政范围或渠道失败补档。",
+      "alternativeRationales": "60允许主要危险与已运行工程/保护的有限通常作用桥，不需四类全民同年全测；40须帮助后实际重要自然危险后果，不能由计划/一般维修或未知推出。80无更强适配证据；null/[]。",
+      "conditionalAlternatives": [],
+      "sourceIds": ["S02", "S12"],
+      "scoreStatus": "reviewed_insufficient_direction",
+      "subpillars": {
+        "heat_humidity": "unresolved",
+        "flood_sea_level": "unresolved",
+        "geophysical": "unresolved",
+        "severe_weather_wildfire": "unresolved"
+      },
+      "subscores": {
+        "heat_humidity": null,
+        "flood_sea_level": null,
+        "geophysical": null,
+        "severe_weather_wildfire": null
+      },
+      "fullyMeasured": false
+    },
+    {
+      "id": "GSS",
+      "score": 60,
+      "weight": 15,
+      "rationale": "对涉嫌组织犯罪的30人拘留获司法确认，既有当地实际控制支持有限通常净保护；不是终审定罪。",
+      "assumption": "省安全委员会确认老城一次有针对性的司法干预与既有巡查，并判断行动后安全改善。仅在该保护对普通居民日常空间有代表性且从2025年5月到截止日延续的条件下取60。拘留确认不等同终审定罪；对区域冲突、战略外溢与未报侵害的覆盖有限。",
+      "alternativeRationales": "剩余需将释放空间交还公众、住房/照明/视频和常态控制等工作未全完成，但未来任务/源未量化不自动证明干预后普通生活仍有重要后果，因此本案不机械列40数值替代；若有据接受公共空间尚受限的重要净后果桥，可讨论40。80缺更广组织/区域/战略缓冲实证；拒保护/时间/代表桥回未知。",
+      "conditionalAlternatives": [60],
+      "sourceIds": ["S04"],
+      "scoreStatus": "conditional_root_accepted",
+      "subpillars": {
+        "organized_violence": "partial",
+        "regional_conflict": "unresolved",
+        "strategic_exposure": "context"
+      },
+      "subscores": {
+        "organized_violence": null,
+        "regional_conflict": null,
+        "strategic_exposure": null
+      },
+      "fullyMeasured": false
+    },
+    {
+      "id": "ISR",
+      "score": null,
+      "weight": 15,
+      "rationale": "设备项目逾期且影响必要治疗，但药品枢纽、出院接续、分区水务与地方执法已实际运行；现有材料不能判定普通居民通常面对的制度执行净方向。",
+      "assumption": "S07的第二台设备履约延迟构成独立组织证据。S03第41–43页还记录了北部药品枢纽的实际交付、PASS接续评估和受监测首次专科就诊的公共预约使用；S02和S04有跨机构响应的实例。单项设备延误能否代表通常制度约束、局部成功能否代表常态恢复，均缺有判别力的本地适配。",
+      "alternativeRationales": "如实际纠正／申诉或其他关键交付证实重要执行障碍持续，40有据；如普通居民的服务触达与恢复广度有进一步支持，可重审60。谢菲尔德的持续照护预算与住房申诉障碍、哥廷根的实际社会援助与全天应变构成同尺度对照。",
+      "conditionalAlternatives": [],
+      "sourceIds": ["S02", "S03", "S04", "S07"],
+      "scoreStatus": "reviewed_insufficient_direction",
+      "subpillars": {
+        "governance": "partial",
+        "adaptive_capacity": "partial",
+        "social_cohesion": "context",
+        "emergency_recovery": "context"
+      },
+      "subscores": {
+        "governance": null,
+        "adaptive_capacity": null,
+        "social_cohesion": null,
+        "emergency_recovery": null
+      },
+      "fullyMeasured": false
+    },
+    {
+      "id": "RES",
+      "score": null,
+      "weight": 10,
+      "rationale": "真实供水与分区保障已核，食品/家庭能源及合并普通净取得方向未闭。",
+      "assumption": "S02原水维修延期仍使ViaMilano服务区有夜间关闭安排，同时多个Sassari分区维持h24/无中断，不能把Stintino/Castelsardo/PortoTorres水车移为本地救助，也不能把计划每次停水当均已发生或持续2026。医院膳食/大学化妆品不当普通居民营养，未凭中位资源默认水食能都可承担。",
+      "alternativeRationales": "60可用真实供给+有限普通净费用/帮助桥，不求全户账本；当前食品/家庭能源是实质缺项。40可由帮助后真实重要资源约束支持，不需多数，但这条2025临时维修不能无延续证据冒当前长期断供，且夜间计划不是全体居民实际负担。80无更强稳健取得链；null/[]，取得Abbanoa年报失败不扣能力。",
+      "conditionalAlternatives": [],
+      "sourceIds": ["S02"],
+      "scoreStatus": "reviewed_insufficient_direction",
+      "subpillars": {
+        "water": "partial",
+        "food": "unresolved",
+        "energy": "unresolved",
+        "supply_chain": "context"
+      },
+      "subscores": {
+        "water": null,
+        "food": null,
+        "energy": null,
+        "supply_chain": null
+      },
+      "fullyMeasured": false
+    },
+    {
+      "id": "MED",
+      "score": 40,
+      "weight": 15,
+      "rationale": "必要诊疗真实运作且结局混合，但帮助后仍有超肿瘤临床适宜时点的实际等待。",
+      "assumption": "S03p17是Sassari两个院区真实急诊，p21多科活动/出院接续，p33–34是PNE2025版反映2024的院区混合质量，不平均不同队列或冒显著性；全AOU其他统计含Alghero。S07明确2025治疗640人、2026Jan至earlyJun约285人；Radixact已投、两班持续、Jun1日27到31后仍约130等待且部分超肿瘤临床合适时点。公共SSR/RAS供给(S03p9/36)、CUP制度分支/出院药物衔接(S09)和题设通常保障形成有限普通净取得背景，不冒全部费用全免。",
+      "alternativeRationales": "60公平：真实必要服务、卒中/部分外科等结局正证及持续新增治疗可支持通常可用；本案40强调已采取帮助后仍影响必要治疗的临床时效，不要求多数/死亡/崩溃。PNE高低混合本身不自动40；130是当时等待人数非全居民率，二机/外转仍计划不是已闭合。80无更强质量/净可得冗余；拒Jun至截止/普通重要性桥回未知。",
+      "conditionalAlternatives": [40, 60],
+      "sourceIds": ["S03", "S07", "S09"],
+      "scoreStatus": "conditional_root_accepted",
+      "subpillars": {
+        "access": "partial",
+        "routine_quality": "partial",
+        "specialist_capacity": "partial",
+        "system_continuity": "partial"
+      },
+      "subscores": {
+        "access": null,
+        "routine_quality": null,
+        "specialist_capacity": null,
+        "system_continuity": null
+      },
+      "fullyMeasured": false
+    },
+    {
+      "id": "LON",
+      "score": 60,
+      "weight": 10,
+      "rationale": "合资格实体器官手术由SSN支付，Sassari承担肾病患者术前准备，并实际持续随访约250名不同实体器官受者。",
+      "assumption": "D01于2026-10-08记载既有肾病评估、入列准备及术后随访；肾、胰、肝、心、肺受者的约250人为混合门诊患者池，手术在撒丁或意大利本土进行，不推全FUA手术数。D02同类别SSN基本保障覆盖经临床筛选居民的器官移植手术；D03/D04在地补助与续办须符合居民、收入及家庭等适用条件。有限采纳普通合资格长期居民能利用实际转介和接续并承担帮助后的剩余重复照护，不假定零等待或家庭无自付和停工。历史造血移植与D05成人自体项目保持独立，R01的外国观察不转为本地疗效。",
+      "alternativeRationales": "供体等待、院外就医交通和家属照护仍可能负担显著；250人未经居住地或覆盖类型分层。拒绝普通资格与净照护假设则未知、回21–81；若有实际重要余障可重审40，无因果依据按登记者或手术量推80。武汉的首住支付未知，米兰有实际治疗与通常支付相连，同一门槛适用。",
+      "conditionalAlternatives": [60],
+      "sourceIds": ["S03", "S09", "S11", "R01", "D01", "D02", "D03", "D04", "D05"],
+      "scoreStatus": "conditional_root_accepted",
+      "subpillars": {
+        "translation": "partial",
+        "trial_maturity": "partial",
+        "regulatory_adoption": "context",
+        "resident_access": "partial"
+      },
+      "subscores": {
+        "translation": null,
+        "trial_maturity": null,
+        "regulatory_adoption": null,
+        "resident_access": null
+      },
+      "fullyMeasured": false
+    },
+    {
+      "id": "TEC",
+      "score": 60,
+      "weight": 10,
+      "rationale": "当地持续知识研究到真实产品/专业服务，支持有限产用和扩散能力。",
+      "assumption": "S05学校网页发布／修改元数据显示2026-06-05。软件与咨询客户、研究进入产品支持大学知识在本地持续转化与产业应用的有限判断。资料属校方自述，无全功能区采用率；Asinara岛的制造不移入1508。若市场应用、当地适配或时间延续假设不成立则撤回。",
+      "alternativeRationales": "大学自述缺独立效益和采用广度。现有具体服务与产品可条件支持60，未来愿景不计已交付；未发现可定40的实际严重技术取得障碍或可定80的广泛冗余。",
+      "conditionalAlternatives": [60],
+      "sourceIds": ["S05", "S08"],
+      "scoreStatus": "conditional_root_accepted",
+      "subpillars": {
+        "knowledge_output": "partial",
+        "industry_density": "context",
+        "digital_infrastructure": "partial",
+        "diffusion": "partial"
+      },
+      "subscores": {
+        "knowledge_output": null,
+        "industry_density": null,
+        "digital_infrastructure": null,
+        "diffusion": null
+      },
+      "fullyMeasured": false
+    },
+    {
+      "id": "OPT",
+      "score": null,
+      "weight": 10,
+      "rationale": "个人对外交通、长期合法进入、资金与通信接续未形成实际可用组合。",
+      "assumption": "Alghero机场近似点不在旧1508且不是航班/价格/到达证明；跨界可以真实通常路径适配，不能用边界排除。EU公民背景不自动证明某地长期居留、本人资金和永久通信；未复用别城完整选择权分数。",
+      "alternativeRationales": "60允许一条有据普通交通/长期资格/个人资金通信净路径，不索所有目的地/逐笔交易；40需帮助后实际重要退出阻碍，不从离岛/未知或源少推出。80无更强冗余实证；null/[]。",
+      "conditionalAlternatives": [],
+      "sourceIds": [],
+      "scoreStatus": "reviewed_insufficient_direction",
+      "subpillars": {
+        "transport_redundancy": "context",
+        "legal_mobility": "unresolved",
+        "asset_portability": "unresolved",
+        "network_continuity": "unresolved"
+      },
+      "subscores": {
+        "transport_redundancy": null,
+        "legal_mobility": null,
+        "asset_portability": null,
+        "network_continuity": null
+      },
+      "fullyMeasured": false
+    }
+  ],
+  "expectedConditionalTotal": null,
+  "knownWeightedSubtotal": 27,
+  "unknownWeight": 50,
+  "unresolvedScoreRange": [27, 77],
+  "fullyMeasured": false,
+  "coverageReview": [
+    {
+      "dimension": "PCS",
+      "subpillar": "heat_humidity",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02", "S12"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "PCS",
+      "subpillar": "flood_sea_level",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02", "S12"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "PCS",
+      "subpillar": "geophysical",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02", "S12"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "PCS",
+      "subpillar": "severe_weather_wildfire",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02", "S12"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "GSS",
+      "subpillar": "organized_violence",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S04"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "GSS",
+      "subpillar": "regional_conflict",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S04"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "GSS",
+      "subpillar": "strategic_exposure",
+      "status": "context",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S04"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "ISR",
+      "subpillar": "governance",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02", "S03", "S04", "S07"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "ISR",
+      "subpillar": "adaptive_capacity",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02", "S03", "S04", "S07"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "ISR",
+      "subpillar": "social_cohesion",
+      "status": "context",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02", "S03", "S04", "S07"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "ISR",
+      "subpillar": "emergency_recovery",
+      "status": "context",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02", "S03", "S04", "S07"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "RES",
+      "subpillar": "water",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "RES",
+      "subpillar": "food",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "RES",
+      "subpillar": "energy",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "RES",
+      "subpillar": "supply_chain",
+      "status": "context",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S02"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "MED",
+      "subpillar": "access",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07", "S09"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "MED",
+      "subpillar": "routine_quality",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07", "S09"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "MED",
+      "subpillar": "specialist_capacity",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07", "S09"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "MED",
+      "subpillar": "system_continuity",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07", "S09"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "LON",
+      "subpillar": "translation",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S09", "S11", "R01", "D01", "D02", "D03", "D04", "D05"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "LON",
+      "subpillar": "trial_maturity",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S09", "S11", "R01", "D01", "D02", "D03", "D04", "D05"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "LON",
+      "subpillar": "regulatory_adoption",
+      "status": "context",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S09", "S11", "R01", "D01", "D02", "D03", "D04", "D05"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "LON",
+      "subpillar": "resident_access",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S09", "S11", "R01", "D01", "D02", "D03", "D04", "D05"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "TEC",
+      "subpillar": "knowledge_output",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S05", "S08"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "TEC",
+      "subpillar": "industry_density",
+      "status": "context",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S05", "S08"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "TEC",
+      "subpillar": "digital_infrastructure",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S05", "S08"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "TEC",
+      "subpillar": "diffusion",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S05", "S08"],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "OPT",
+      "subpillar": "transport_redundancy",
+      "status": "context",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": [],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "OPT",
+      "subpillar": "legal_mobility",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": [],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "OPT",
+      "subpillar": "asset_portability",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": [],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    },
+    {
+      "dimension": "OPT",
+      "subpillar": "network_continuity",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": [],
+      "scope": "Bounded semantic review, not independently measured subscore."
+    }
+  ],
+  "sensitivity": {
+    "withdrawals": {
+      "GSS": [18, 83],
+      "MED": [21, 86],
+      "LON": [21, 81],
+      "TEC": [21, 81]
+    },
+    "MED60": [30, 80],
+    "allAdoptedBridgesWithdrawn": [0, 100],
+    "notConfidenceInterval": true
+  },
+  "sourceSnapshots": [
+    {
+      "id": "S01",
+      "title": "AOU performance index",
+      "url": "https://www.aousassari.it/amministrazione-trasparente/performance/relazione-sulla-performance/",
+      "requestAtUTC": "2026-10-17T08:18:11.773623+00:00",
+      "websiteOriginalSHA256": "928475df879fa97c30eeced0a21b279e6dbe2b7af4dd58806f4b431d8992841f",
+      "bodyBytes": 130038,
+      "observationAndScope": "Index corrected2025 report adopted21Sep2026; current index29Sep2026. Navigation, not outcome."
+    },
+    {
+      "id": "S02",
+      "title": "Abbanoa Coghinas2 repair and Sassari distribution",
+      "url": "https://www.abbanoa.it/Notizie/Avvisi/GIOVEDI-INTERRUZIONE-ENAS-NEGLI-IMPIANTI-DI-POTABILIZZAZIONE-DI-SASSARI-E-CASTELSARDO",
+      "requestAtUTC": "2026-10-17T08:18:11.773977+00:00",
+      "websiteOriginalSHA256": "7eb9de107c565bdb842f2f9529b7ecf3d7f3bd001ec562fdd7888af7530676c0",
+      "bodyBytes": 75886,
+      "observationAndScope": "9Sep2025 notice updated12Sep; actual repair extension update, district-specific mitigation and scheduled closures; not proof every original planned closure occurred or persisted2026."
+    },
+    {
+      "id": "S03",
+      "title": "AOU corrected2025 performance report",
+      "url": "https://www.aousassari.it/wp-content/uploads/2026/09/ALLEGATO-1-DEL-1568_rsp2025.pdf",
+      "requestAtUTC": "2026-10-17T08:20:22.297733+00:00",
+      "websiteOriginalSHA256": "adb2a2a42c1e257442d54c73cdb9437f733c107d0a4036cf9e147f6f904a3923",
+      "bodyBytes": 3753062,
+      "observationAndScope": "AOU facility group including Alghero. Report PDF creation date 2026-09-16, correction adopted 2026-09-21, index modified 2026-09-29. PNE 2025 panels on pp.33–34 describe 2024. AOU service counts for 2025 and the additional PASS and public appointment figures retain their own patient populations and dates."
+    },
+    {
+      "id": "S04",
+      "title": "Sassari Prefecture public safety27May2025",
+      "url": "https://prefettura.interno.gov.it/it/prefetture/sassari/notizie/comunicato-stampa-27-maggio-2025",
+      "requestAtUTC": "2026-10-17T08:20:22.298091+00:00",
+      "websiteOriginalSHA256": "819162f1e3fe5e1096789d77ea28aa8c293484030152362081a786821355d36f",
+      "bodyBytes": 88135,
+      "observationAndScope": "Actual arrest of30 suspected mafia/drug/trafficking group, judicial validation, repeated policing; safer city is authority assessment, not all final convictions or zero residual harm. Future measures not completed."
+    },
+    {
+      "id": "S05",
+      "title": "University actual spin-off knowledge/products/services",
+      "url": "https://www.uniss.it/it/terza-missione/innovazione-e-impresa/startup-spin/le-spin-sostenute-dalluniversita-di-sassari",
+      "requestAtUTC": "2026-10-17T08:20:53.988943+00:00",
+      "websiteOriginalSHA256": "0d11ec7568a99862f0db2baa178c294499420344c121bc459b31714de36927aa",
+      "bodyBytes": 82275,
+      "observationAndScope": "University self-report; HTML article publication and modification metadata both 2026-06-05. Concrete projects and products support limited local knowledge translation, not measured area-wide uptake or Asinara production in 1508."
+    },
+    {
+      "id": "S07",
+      "title": "AOU radiotherapy delivery and inappropriate waiting",
+      "url": "https://www.aousassari.it/radioterapia-oncologica-laou-di-sassari-informa-sui-tempi-di-attesa-e-sulle-misure-adottate-per-garantire-la-continuita-delle-cure/",
+      "requestAtUTC": "2026-10-17T08:24:15.022320+00:00",
+      "websiteOriginalSHA256": "62a5b1a69e6bd49c83ff305fe7a738d2ce2ea8b4ad671026bf6dd0b894e10e5a",
+      "bodyBytes": 126923,
+      "observationAndScope": "Article10Jun2026/currentmodified23Jun: actual2025 treatment,2026 capacity increase plus some waiting beyond clinically appropriate. Future second machine/referrals not actual completed."
+    },
+    {
+      "id": "S08",
+      "title": "University innovation remit",
+      "url": "https://www.uniss.it/it/terza-missione/innovazione-e-impresa",
+      "requestAtUTC": "2026-10-17T08:24:15.028019+00:00",
+      "websiteOriginalSHA256": "0eea2bf7904da30da5188f1471961ab512d81a405cf2724f29cce4bde1447c9a",
+      "bodyBytes": 74230,
+      "observationAndScope": "University remit, HTML publication and modification metadata both 2026-06-12. General support and orientation; not a count of delivered products."
+    },
+    {
+      "id": "S09",
+      "title": "AOU2023 organisational functions",
+      "url": "https://www.aousassari.it/wp-content/uploads/2026/04/11_45_20230704133641.pdf",
+      "requestAtUTC": "2026-10-17T08:28:10.568510+00:00",
+      "websiteOriginalSHA256": "a3be68fc45fccd21ab2d02d65b0de10e1eb390d0147915e358bb28a2d4eb4fdb",
+      "bodyBytes": 1877988,
+      "observationAndScope": "Updated2023 formal clinical/function specification. Selected SCT/aplasia/immune reconstitution followup, institutional CUP and pharmacy continuity; not2025 actual patient closure. Outpatient disease lists in hematology105/oncology106 look crossed, not silently corrected."
+    },
+    {
+      "id": "S10",
+      "title": "AOU structure index",
+      "url": "https://www.aousassari.it/strutture-sanitarie/",
+      "requestAtUTC": "2026-10-17T08:28:10.568772+00:00",
+      "websiteOriginalSHA256": "bb8542fe84f3718b069eac5e34ca01d9da91231eb039fa594cecb8587ec1de75",
+      "bodyBytes": 163328,
+      "observationAndScope": "Valid current HTML but substantive main only title/navigation, not clinical delivery or absent service."
+    },
+    {
+      "id": "S11",
+      "title": "AOU2021 report with2019–2021 real activity",
+      "url": "https://www.aousassari.it/wp-content/uploads/2026/04/11_591_20220728153120.pdf",
+      "requestAtUTC": "2026-10-17T08:31:53.778488+00:00",
+      "websiteOriginalSHA256": "e5844b218c6484a70f1e28db2ddb0129ba1db8cc170eae48691fcdec53b870cd",
+      "bodyBytes": 2201637,
+      "observationAndScope": "Bozza header retained. Table12 elective admission DRG4812019/2020/2021=21/14/11; not2025, unique residents, exclusively autologous, efficacy or all-transplant census. Later current upload path does not change observation year."
+    },
+    {
+      "id": "S12",
+      "title": "Sassari2025–27 corruption-risk plan",
+      "url": "https://www.comune.sassari.it/.galleries/doc-testi_amm_trasp/allegato2_gestione_rischio_dettaglio_area_2025.pdf",
+      "requestAtUTC": "2026-10-17T08:31:53.778971+00:00",
+      "websiteOriginalSHA256": "fa3a0487709d58be306218064421442a460b9aa11847ec95fc31d98d0e51dbc9",
+      "bodyBytes": 368573,
+      "observationAndScope": "Only selected first2pages; organisational anticorruption risks/controls/targets, not natural-hazard protection or independently audited100% results."
+    },
+    {
+      "id": "R01",
+      "url": "https://www.uzleuven.be/nl/media/600a8621-93f2-47a9-887c-01d563e9b672/Jaarverslag%20transplantatie%202024%2012%20stamceltransplantaties.pdf",
+      "requestAtUTC": "2026-10-15T10:44:09.678924+00:00",
+      "websiteOriginalSHA256": "786c63a4bcb07f542a411e00f95432619c456f472cc267874fd80d92695aeac3",
+      "bodyBytes": 2911972,
+      "observationAndScope": "External mature autologous disease-reconstruction class only, not Italian payment/local outcomes or 2026 Sassari actual treatment count"
+    },
+    {
+      "id": "D01",
+      "title": "AOU Sassari: current post-transplant clinic and renal candidate preparation",
+      "url": "https://www.aousassari.it/laferesi-terapeutica-nei-nuovi-approcci-terapeutici-disciplinari/",
+      "sourceDate": "2026-10-08",
+      "reviewedOn": "2026-12-02",
+      "bodyBytes": 131639,
+      "websiteOriginalSHA256": "961d0eba7e5ee5564dcaa8d8cd3c2d345cc33745df02674031dfbd13eb2f1f26",
+      "observationAndScope": "Existing mixed-organ outpatient caseload, not the number of operations in Sassari or the whole FUA. The congress announcement is not counted as delivered treatment."
+    },
+    {
+      "id": "D02",
+      "title": "Centro Nazionale Trapianti: Donazione e trapianto di organi e tessuti in Italia",
+      "url": "https://www.trapianti.salute.gov.it/sites/default/files/2025-06/C_17_cntPubblicazioni_656_allegato.pdf",
+      "sourceDate": "2025-04",
+      "reviewedOn": "2026-12-02",
+      "bodyBytes": 1648376,
+      "websiteOriginalSHA256": "ec91b05aed09688d02bedaefd2735621ad06bcead0c95ba61f9763ee87dd3384",
+      "observationAndScope": "Page 3, eligible SSN citizens, centre assessment, waiting lists and fully covered organ transplant surgery. PDF credits April 2025. No guarantee of a donor, household cost coverage or local payment amounts."
+    },
+    {
+      "id": "D03",
+      "title": "Comune di Sassari: Provvidenze a favore dei nefropatici",
+      "url": "https://www.comune.sassari.it/it/servizi/servizio/Provvidenze-a-favore-dei-nefropatici/",
+      "sourceDate": "2025-07-24",
+      "reviewedOn": "2026-12-02",
+      "bodyBytes": 71373,
+      "websiteOriginalSHA256": "5a1eeb52971c3704b83498c7755c04e45d2c7b55f4a1aa928a4b6f9b1b086aed",
+      "observationAndScope": "Service page updated July 2025, includes income- and household-related support and a one-off kidney transplant contribution. Dialysis-specific reimbursements remain separate."
+    },
+    {
+      "id": "D04",
+      "title": "Comune di Sassari: Avviso ai beneficiari dei sussidi delle leggi di settore – anno 2026",
+      "url": "https://www.comune.sassari.it/it/novita/notizia/Avviso-ai-beneficiari-dei-sussidi-delle-leggi-di-settore-anno-2026/",
+      "sourceDate": "2026-06-23",
+      "reviewedOn": "2026-12-02",
+      "bodyBytes": 55629,
+      "websiteOriginalSHA256": "108412dfc60ecc7abf84548deacaf0c4ed224daadc5cd02a126eb551bb84bf92",
+      "observationAndScope": "Page updated June 23; instructions for payment continuity, recording separate renal and nonrenal solid-organ branches. No patient count, award amount or receipt by the clinic patients."
+    },
+    {
+      "id": "D05",
+      "title": "Regional hospital agreement listing AOU Sassari CIC 870",
+      "url": "https://www.aousassari.it/documenti/11_644_20240611174610.pdf",
+      "sourceDate": "2024-06",
+      "reviewedOn": "2026-12-02",
+      "bodyBytes": 155770,
+      "websiteOriginalSHA256": "0bbad3d48de738e532f3daad98b7a74958b75ef8ec0074c016576c0845bdc8dd",
+      "observationAndScope": "Pages 1–2 list the adult autologous clinical unit. Programme role only; not evidence of solid-organ operations or 2026 case volume. June 2024 upload and response timestamp."
+    }
+  ],
+  "failedSourceReads": [
+    {
+      "id": "S06",
+      "url": "https://www.abbanoa.it/ocmultibinary/download/4814/109667/1/d2b1bc34b198a561a041991ccecbbcdf.pdf/file/Bilancio%2BAbbanoa%2Bal%2B31-12-2024.pdf",
+      "requestAtUTC": "2026-10-17T08:20:53.989268+00:00",
+      "classification": "transport_error_no_body",
+      "validOriginal": false,
+      "observationAndScope": "Transport SSL EOF, no HTTP response body; closed exact original, no alternative recovery or capacity inference."
+    }
+  ],
+  "referenceBoundaryCheck": {
+    "allLoaded": 9031,
+    "repairedInvalid": 136,
+    "gpkgSHA256": "9934364827132232df67e8984768fb30865a846f5a786db999d49fc37fb7698d",
+    "target": {
+      "fid": 5732,
+      "eFUA_ID": 1508.0,
+      "UC_num": 1.0,
+      "UC_IDs": "2556",
+      "eFUA_name": "Sassari",
+      "Commuting": 1.0,
+      "Cntry_ISO": "ITA",
+      "Cntry_name": "Italy",
+      "FUA_area": 149.0,
+      "UC_area": 22.0,
+      "FUA_p_2015": 142974.32500880957,
+      "UC_p_2015": 89552.05354309082,
+      "Com_p_2015": 53422.271465718746
+    },
+    "originalWKBsha256": "e13df99e26781a2b92a790308c1bb12b8e559ef5d71f423ebb8d9b11fe012dde",
+    "analystApproximatePoints": [
+      ["centre", 8.56, 40.727],
+      ["SanPietro", 8.552, 40.721],
+      ["TruncuReale", 8.504, 40.795],
+      ["PortoTorres", 8.402, 40.835],
+      ["Algheroairport", 8.291, 40.632]
+    ],
+    "pointMatches": {
+      "centre": [1508],
+      "SanPietro": [1508],
+      "TruncuReale": [],
+      "PortoTorres": [],
+      "Algheroairport": []
+    },
+    "notOfficialFootprintsOrCoverage": true,
+    "decemberReview": "Reviewed the archived geometry results. The overlay was not repeated in December."
+  },
+  "priorityCompletionReview": {
+    "path": "docs/cci-sassari-priority-review.md",
+    "sha256": "dd921eb53f64871af0e5e51e6b7bb3df32a2a7e7408f1c6ff8ddc0f4b8bbb4e1",
+    "fixedInputCommit": "58cd14c3089a19e2a7197dde7f793fda1bd0b59c",
+    "fixedCases": 133,
+    "fixedComplete": 28,
+    "archivedDraftSha256": "237254da42480eb239ef53e7677bd1125a463be06b53b4bfb58a9040e7bf737c",
+    "archivedDraftScores": {
+      "ISR": 40,
+      "LON": 60
+    },
+    "authorManifestSha256": "eea207754f711bfa244f83ab8acd45cf2c28a8caddd27f0badea543eed8be67f",
+    "authorPayloadsVerified": 133,
+    "authorReportSha256": "2d6e262a18eacd56b5a01d9c6d0248c379f07b9ae60afe62b30f3341ae6f8aa2",
+    "crossManifestSha256": "a0c517e748fcfd8670ac401a290ab1646f29833e110c872516ebd85eb245a2dc",
+    "crossPayloadsVerified": 25,
+    "crossReportSha256": "ca1fddb52fada11c8a4e0c2393f741dda75049cff51439f65234352dc5ffc80e",
+    "rawBodiesVerified": 12,
+    "decemberReviewedPageImages": {
+      "S03": [33, 34],
+      "S11": [23],
+      "R01": [13]
+    },
+    "additionalS03TextPagesForInstitutionalEvidence": [41, 42, 43],
+    "archivedBodiesAuthenticatedAtCutoff": false,
+    "decemberNewSourceIds": ["D01", "D02", "D03", "D04", "D05"]
+  },
+  "limitations": [
+    "Unknown dimensions keep the full model domain. All 31 subpillars lack measured subscores. Conditional ranges are arithmetic, not confidence intervals or exclusion bounds.",
+    "The 2026-10-17 source snapshots and PDF metadata do not authenticate identical historical bytes on the cutoff date.",
+    "The October author and cross-review suggested ISR40 and LON60. In December ISR is withheld and LON60 is supported through a separately verified solid-organ route, not by combining the historical marrow cohort with solid-organ recipients. The new response hashes identify the bodies read in December and do not authenticate identical bytes on the October cutoff."
+  ],
+  "globalRankingEligible": false,
+  "qualified32Threshold": null,
+  "candidateUniverseRetained": 9031,
+  "newAndUnmatchedCompetitorsRetained": true,
+  "supportedExclusions": 0
+}

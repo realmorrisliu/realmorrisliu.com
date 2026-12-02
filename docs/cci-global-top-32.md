@@ -1,5 +1,7 @@
 # CCI 全球 Top 32：从全量候选产生排名
 
+当前进度见[本轮研究记录](cci-research-priority.md)与[全候选核验结果](data/cci-local-2026-rank-audit.json)。下文各批次的计数对应当时的证据快照。
+
 **2026-10-13 第十三批验收：** [Helsinki687安全](cci-helsinki-gss-priority-review.md)补地方分类观察与共享供水实际保护后GSS条件60、条件中心62；重要尾部及危机协调残余支持40替代59，拒绝影响／适配／延续推定仍53—68，其他七维不变。新增[Geneva29](cci-geneva-priority-review.md)六维条件60、GSS／RES未知，45—70、无中心；私区质量、RAC成本与保险净取得分开。当前**45份审阅、16完整／29部分、8,986未审**。[大邱](cci-daegu-priority-review.md)补2025水质及2026实际替供、确认多数旧KPI分析期2020—2021，未评分；[波士顿](cci-boston-gss-priority-review.md)／[广州LON](cci-guangzhou-lon-priority-review.md)无新增判别链按规则停止、原八维对象不变。[全球知识线索](cci-global-knowledge-priority-review.md)保留WIPO2025全部100标签、79名称国别对应及21未解决；2026数值未采用、无集群指标移入。下一批最多三项并行，检验Salt Lake City4881／Seattle／Sydney的实际八维组合，研究顺序不是排名。全部保留、零排除，无合格第32名门槛；以下为历史快照。
 
 **2026-10-13 第十二批验收：** 新增[Aalborg46](cci-aalborg-priority-review.md)PCS／RES未知，GSS／ISR／LON／TEC／OPT条件60、MED40，域42—67、无中心；MED60替代45—70，临床过程／结局／缺记录与通常取得推定分开。[西安GSS](cci-xian-gss-comparability-review.md)原60撤回未知，其他七维不变，域45—70，保护实绩仍保留。当前**44份审阅、15完整／29部分、8,987未审**。[多国服务入口](cci-global-priority-coverage-review.md)核ITU28条目／60链接，恰3英文PDF关键表已读；[全9031来源关联](data/cci-u4ssc-source-inventory.json)8候选名称国别匹配、20索引条目未匹配而保留，不转指标或分数。逐KPI年代、原采集范围及2026通常居民适配未闭，不是当前全球面板；全部候选保留、零排除，无合格第32名门槛。以下旧计数及评分为阶段快照。
