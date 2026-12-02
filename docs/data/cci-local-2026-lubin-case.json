@@ -1,0 +1,727 @@
+{
+  "status": "real_conditional_calibration_case_not_ranking",
+  "candidateId": 1001,
+  "sourceName": "Lubin",
+  "countryIso": "POL",
+  "targetYear": 2026,
+  "evidenceCutoff": "2026-10-10",
+  "retrievedOn": "2026-10-17",
+  "residentPerspective": "local_citizen_ordinary_resident_median_income_usual_coverage",
+  "researchFrozenInputCommit": "d9b3ebda626cfc7980ac2f54bfe80fdb073c7b5e",
+  "fixedInputCases": 133,
+  "fixedInputComplete": 28,
+  "boundaryVersion": "GHS-FUA R2019A",
+  "name": "Lubin reference functional area",
+  "residentEligibility": "通常长期居住的波兰公民、当地中位收入及通常有效保障，无固定年龄。",
+  "reviewedOn": "2026-12-02",
+  "evidenceReview": "cci-lubin-priority-review.md",
+  "boundaryReview": "cci-lubin-priority-review.md",
+  "referenceBoundaryCheck": {
+    "sourceSha256": "9934364827132232df67e8984768fb30865a846f5a786db999d49fc37fb7698d",
+    "allLoaded": 9031,
+    "invalidRepairedWithAreaAndExtentPreserved": 136,
+    "target": {
+      "candidateId": 1001,
+      "sourceName": "Lubin",
+      "countryIso": "POL",
+      "linkedUrbanCentre": 2996,
+      "areaKm2": 391
+    },
+    "pointMatches": {
+      "LubinCentre": [1001],
+      "RegionalHospitalBema5": [1001],
+      "KGHQ": [1001],
+      "LublinCheck": [3644],
+      "MCZCurie66": [1001],
+      "MineLubinNorth": [1001]
+    },
+    "referencePointsEstablishServiceCoverage": false
+  },
+  "dimensions": [
+    {
+      "id": "PCS",
+      "weight": 15,
+      "score": null,
+      "subpillars": {
+        "heat_humidity": "unresolved",
+        "flood_sea_level": "unresolved",
+        "geophysical": "context",
+        "severe_weather_wildfire": "unresolved"
+      },
+      "subscores": {
+        "heat_humidity": null,
+        "flood_sea_level": null,
+        "geophysical": null,
+        "severe_weather_wildfire": null
+      },
+      "fullyMeasured": false,
+      "rationale": "供水修复和医疗设施保障有实际记录，尚未连接到居民主要自然暴露及通常防护效果。",
+      "assumption": "矿区地质叙述或院内供水不能代表全功能区住宅的自然风险保护。",
+      "sourceIds": ["S03", "S05"],
+      "scoreStatus": "reviewed_insufficient_direction",
+      "conditionalAlternatives": []
+    },
+    {
+      "id": "GSS",
+      "weight": 15,
+      "score": null,
+      "subpillars": {
+        "organized_violence": "unresolved",
+        "regional_conflict": "unresolved",
+        "strategic_exposure": "unresolved"
+      },
+      "subscores": {
+        "organized_violence": null,
+        "regional_conflict": null,
+        "strategic_exposure": null
+      },
+      "fullyMeasured": false,
+      "rationale": "企业业务连续性和市级援助体现局部能力，未形成普通居民安全的可判方向。",
+      "assumption": "企业和专项援助对象的观察不自动适用一般生活及跨区域冲突情境。",
+      "sourceIds": ["S06", "S07"],
+      "scoreStatus": "reviewed_insufficient_direction",
+      "conditionalAlternatives": []
+    },
+    {
+      "id": "ISR",
+      "weight": 15,
+      "score": 60,
+      "subpillars": {
+        "governance": "partial",
+        "adaptive_capacity": "partial",
+        "social_cohesion": "partial",
+        "emergency_recovery": "partial"
+      },
+      "subscores": {
+        "governance": null,
+        "adaptive_capacity": null,
+        "social_cohesion": null,
+        "emergency_recovery": null
+      },
+      "fullyMeasured": false,
+      "rationale": "市内实际提供餐食、住房与照护补差，延迟的供热券在下一季度支付。供水异常也有实际修复和复检。",
+      "assumption": "接受市内交付、纠正及经历延迟后的恢复对功能区普通居民的制度可用性有有限代表，并持续到截止日。受益资格、支付延迟和部分转介未落实均保留。",
+      "sourceIds": ["S03", "S07"],
+      "scoreStatus": "conditional_root_accepted",
+      "conditionalAlternatives": [60]
+    },
+    {
+      "id": "RES",
+      "weight": 10,
+      "score": 60,
+      "subpillars": {
+        "water": "partial",
+        "food": "partial",
+        "energy": "partial",
+        "supply_chain": "partial"
+      },
+      "subscores": {
+        "water": null,
+        "food": null,
+        "energy": null,
+        "supply_chain": null
+      },
+      "fullyMeasured": false,
+      "rationale": "水网异常后复检恢复；配送中心车辆接受检查，市内批发食品有实际成交记录。2025 年提供 6,703 餐，106 项供热券批准后于 2026 年第一季度支付。",
+      "assumption": "推定市区日常食品、水及供热代表本功能区通常取得，中位资源足以应付基本支出。救助仅适用于相应条件；超限食品在风险通知前即售出，供热券也曾延期。拒绝这种有限的地域、价格或延续判断则撤回。",
+      "sourceIds": ["S03", "S07"],
+      "scoreStatus": "conditional_root_accepted",
+      "conditionalAlternatives": [60]
+    },
+    {
+      "id": "MED",
+      "weight": 15,
+      "score": 60,
+      "subpillars": {
+        "access": "partial",
+        "routine_quality": "partial",
+        "specialist_capacity": "partial",
+        "system_continuity": "partial"
+      },
+      "subscores": {
+        "access": null,
+        "routine_quality": null,
+        "specialist_capacity": null,
+        "system_continuity": null
+      },
+      "fullyMeasured": false,
+      "rationale": "MCZ 心脏科及当地医院有实际运行、卫生检查和整改；MOPS 家护 31,673 小时，全年共 103 人在住宿照护机构居住，市政府有补差实绩。",
+      "assumption": "采用通常有效保障可进入适用公费服务、余费及接续通常可承受的有限判断。部分须全天照护者未在转介年入住；MCZ 自备井超限有替代市管网，其他机构整改完成情况不明。拒绝地域、时间、付费及净照护判断则撤回。",
+      "sourceIds": ["S03", "S07", "S12", "S13", "S14"],
+      "scoreStatus": "conditional_root_accepted",
+      "conditionalAlternatives": [40, 60],
+      "alternativeRationales": {
+        "40": "适用对象家护已不足。市内六人转介、五人入住；外市九人转介、其中六人当年入住。若接受转介后仍有重要接续与共同付费障碍且延续到截止，评分可取 40。差额未证明全年无替代照护。",
+        "withdrawal": "若通常保险、费用及接续方向不能成立，维度撤回未知。"
+      }
+    },
+    {
+      "id": "LON",
+      "weight": 10,
+      "score": null,
+      "subpillars": {
+        "translation": "unresolved",
+        "trial_maturity": "unresolved",
+        "regulatory_adoption": "unresolved",
+        "resident_access": "unresolved"
+      },
+      "subscores": {
+        "translation": null,
+        "trial_maturity": null,
+        "regulatory_adoption": null,
+        "resident_access": null
+      },
+      "fullyMeasured": false,
+      "rationale": "医院实际开展心脏介入等治疗。该档案不足以确认成熟器官、组织或造血重建的实际实施，以及对应的通常转诊和支付随访。",
+      "assumption": "常规心脏介入不能单独确立本维度的成熟替换治疗链。",
+      "sourceIds": ["S13", "S14"],
+      "scoreStatus": "reviewed_insufficient_direction",
+      "conditionalAlternatives": []
+    },
+    {
+      "id": "TEC",
+      "weight": 10,
+      "score": 60,
+      "subpillars": {
+        "knowledge_output": "partial",
+        "industry_density": "partial",
+        "digital_infrastructure": "partial",
+        "diffusion": "partial"
+      },
+      "subscores": {
+        "knowledge_output": null,
+        "industry_density": null,
+        "digital_infrastructure": null,
+        "diffusion": null
+      },
+      "fullyMeasured": false,
+      "rationale": "Lubin 矿在测试后使用 SWK 锚杆台车。集团报告记录各矿共同测试的项目已有五项任务投入生产。",
+      "assumption": "有限推定本地参与了共享工程改进，2022 年的产用能力延续至截止日。矿业页的 2025 年末储量提供运营背景，不能将集团全部研发、投产任务或其他矿区部署记在 Lubin。",
+      "sourceIds": ["S05", "S06"],
+      "scoreStatus": "conditional_root_accepted",
+      "conditionalAlternatives": [60]
+    },
+    {
+      "id": "OPT",
+      "weight": 10,
+      "score": null,
+      "subpillars": {
+        "transport_redundancy": "unresolved",
+        "legal_mobility": "context",
+        "asset_portability": "unresolved",
+        "network_continuity": "unresolved"
+      },
+      "subscores": {
+        "transport_redundancy": null,
+        "legal_mobility": null,
+        "asset_portability": null,
+        "network_continuity": null
+      },
+      "fullyMeasured": false,
+      "rationale": "波兰本国公民有条件性欧盟法律路径，存档的本地时刻表仅提供脚本入口。",
+      "assumption": "未查明实际跨境接续，以及个人取得资金和通信的可行组合。",
+      "sourceIds": ["S10", "EU-MOBILITY"],
+      "scoreStatus": "reviewed_insufficient_direction",
+      "conditionalAlternatives": []
+    }
+  ],
+  "expectedConditionalTotal": null,
+  "knownWeightedSubtotal": 30.0,
+  "unknownWeight": 50,
+  "unresolvedScoreRange": [30.0, 80.0],
+  "sensitivity": {
+    "rejectISR": {
+      "knownWeightedSubtotal": 21.0,
+      "unknownWeight": 65,
+      "unresolvedScoreRange": [21.0, 86.0]
+    },
+    "rejectRES": {
+      "knownWeightedSubtotal": 24.0,
+      "unknownWeight": 60,
+      "unresolvedScoreRange": [24.0, 84.0]
+    },
+    "rejectMED": {
+      "knownWeightedSubtotal": 21.0,
+      "unknownWeight": 65,
+      "unresolvedScoreRange": [21.0, 86.0]
+    },
+    "rejectTEC": {
+      "knownWeightedSubtotal": 24.0,
+      "unknownWeight": 60,
+      "unresolvedScoreRange": [24.0, 84.0]
+    },
+    "MED40": {
+      "knownWeightedSubtotal": 27,
+      "unknownWeight": 50,
+      "unresolvedScoreRange": [27, 77]
+    }
+  },
+  "fullyMeasured": false,
+  "globalRankingEligible": false,
+  "supportedExclusions": 0,
+  "qualified32Threshold": null,
+  "candidateUniverseRetained": 9031,
+  "newAndUnmatchedCompetitorsRetained": true,
+  "coverageReview": [
+    {
+      "dimension": "PCS",
+      "subpillar": "heat_humidity",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S05"]
+    },
+    {
+      "dimension": "PCS",
+      "subpillar": "flood_sea_level",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S05"]
+    },
+    {
+      "dimension": "PCS",
+      "subpillar": "geophysical",
+      "status": "context",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S05"]
+    },
+    {
+      "dimension": "PCS",
+      "subpillar": "severe_weather_wildfire",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S05"]
+    },
+    {
+      "dimension": "GSS",
+      "subpillar": "organized_violence",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S06", "S07"]
+    },
+    {
+      "dimension": "GSS",
+      "subpillar": "regional_conflict",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S06", "S07"]
+    },
+    {
+      "dimension": "GSS",
+      "subpillar": "strategic_exposure",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S06", "S07"]
+    },
+    {
+      "dimension": "ISR",
+      "subpillar": "governance",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07"]
+    },
+    {
+      "dimension": "ISR",
+      "subpillar": "adaptive_capacity",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07"]
+    },
+    {
+      "dimension": "ISR",
+      "subpillar": "social_cohesion",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07"]
+    },
+    {
+      "dimension": "ISR",
+      "subpillar": "emergency_recovery",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07"]
+    },
+    {
+      "dimension": "RES",
+      "subpillar": "water",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07"]
+    },
+    {
+      "dimension": "RES",
+      "subpillar": "food",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07"]
+    },
+    {
+      "dimension": "RES",
+      "subpillar": "energy",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07"]
+    },
+    {
+      "dimension": "RES",
+      "subpillar": "supply_chain",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07"]
+    },
+    {
+      "dimension": "MED",
+      "subpillar": "access",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07", "S12", "S13", "S14"]
+    },
+    {
+      "dimension": "MED",
+      "subpillar": "routine_quality",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07", "S12", "S13", "S14"]
+    },
+    {
+      "dimension": "MED",
+      "subpillar": "specialist_capacity",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07", "S12", "S13", "S14"]
+    },
+    {
+      "dimension": "MED",
+      "subpillar": "system_continuity",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S03", "S07", "S12", "S13", "S14"]
+    },
+    {
+      "dimension": "LON",
+      "subpillar": "translation",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S13", "S14"]
+    },
+    {
+      "dimension": "LON",
+      "subpillar": "trial_maturity",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S13", "S14"]
+    },
+    {
+      "dimension": "LON",
+      "subpillar": "regulatory_adoption",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S13", "S14"]
+    },
+    {
+      "dimension": "LON",
+      "subpillar": "resident_access",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S13", "S14"]
+    },
+    {
+      "dimension": "TEC",
+      "subpillar": "knowledge_output",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S05", "S06"]
+    },
+    {
+      "dimension": "TEC",
+      "subpillar": "industry_density",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S05", "S06"]
+    },
+    {
+      "dimension": "TEC",
+      "subpillar": "digital_infrastructure",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S05", "S06"]
+    },
+    {
+      "dimension": "TEC",
+      "subpillar": "diffusion",
+      "status": "partial",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S05", "S06"]
+    },
+    {
+      "dimension": "OPT",
+      "subpillar": "transport_redundancy",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S10", "EU-MOBILITY"]
+    },
+    {
+      "dimension": "OPT",
+      "subpillar": "legal_mobility",
+      "status": "context",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S10", "EU-MOBILITY"]
+    },
+    {
+      "dimension": "OPT",
+      "subpillar": "asset_portability",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S10", "EU-MOBILITY"]
+    },
+    {
+      "dimension": "OPT",
+      "subpillar": "network_continuity",
+      "status": "unresolved",
+      "score": null,
+      "fullyMeasured": false,
+      "sourceIds": ["S10", "EU-MOBILITY"]
+    }
+  ],
+  "sourceSnapshots": [
+    {
+      "id": "S02",
+      "url": "https://www.gov.pl/web/psse-lubin/raport-o-stanie-bezpieczenstwa-za-2025-rok",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:43:37.831558+00:00",
+      "publicationObservationScope": "27Feb2026officialfirstpublicationpage/2025countyreport",
+      "bodyBytes": 23055,
+      "bodySHA256": "2c451d59442fc171c3aa77e64affff9ee16b401da880d134f0b860d5dd05a545",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    },
+    {
+      "id": "S03",
+      "url": "https://www.gov.pl/attachment/71214a21-1707-4991-aeb6-e1d76e567ef4",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:44:46.513965+00:00",
+      "publicationObservationScope": "2025observations;PDFcreate/modify25Feb2026;linked27Feb2026page",
+      "bodyBytes": 1015035,
+      "bodySHA256": "d1b90eef4e7949cced48606c2c3e6b9df54ba21c0d6d06610e52387818f52118",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    },
+    {
+      "id": "S04",
+      "url": "https://bip.mops.lubin.pl/cms/6148/sprawozdania",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:44:49.750097+00:00",
+      "publicationObservationScope": "reportsindexlastchange27Apr2026,firstindex2015notfirst2025file",
+      "bodyBytes": 39579,
+      "bodySHA256": "29acc4251bd63ed8265c39164d7404fdc3ada7ac43c206241002bb6b456d7b93",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    },
+    {
+      "id": "S05",
+      "url": "https://kghm.com/pl/biznes/wydobycie-i-wzbogacanie-sx-ew/lubin",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:45:01.934105+00:00",
+      "publicationObservationScope": "currentpagewith31Dec2025resources,mixed1968–2014historicproduction",
+      "bodyBytes": 274164,
+      "bodySHA256": "baae5564f85dd2c0289fd9aaa0156400a4657af7388c071f30b1f020d2d48eff",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    },
+    {
+      "id": "S06",
+      "url": "https://raportcsr2022.kghm.com/wp-content/uploads/2023/09/KGHMRaport222.pdf",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:45:04.921845+00:00",
+      "publicationObservationScope": "KGHM2022report;PDFcreate/modify27Sep2023",
+      "bodyBytes": 20242261,
+      "bodySHA256": "9df509c77a36fbd8f2556a2f951b5a502cc41217082a659988ce3074866a5b78",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    },
+    {
+      "id": "S07",
+      "url": "https://bip-v1-files.idcom-web.pl/sites/47101/cms/szablony/6148/pliki/sprawozdanie_opisowe_za_rok_2025.pdf",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:45:38.160220+00:00",
+      "publicationObservationScope": "2025deliveryandQ12026heatpayment;PDFcreate27Apr2026/indexsameAprilday;notcutoffsamebytes",
+      "bodyBytes": 2006573,
+      "bodySHA256": "6d568a820f959939c7f0e3b92e2ca0d083daf6e37eba9b3deee4c03b94b92bf6",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    },
+    {
+      "id": "S08",
+      "url": "https://www.lubin.pl/raport-o-stanie-miasta/",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:45:42.478035+00:00",
+      "publicationObservationScope": "undatedlocalportalreportindex;video2024;latestnewsaftercutoffnotadopted",
+      "bodyBytes": 118198,
+      "bodySHA256": "3cced309793bc2f93fe56a1c3227b66b571a5796fd00a475ff1a1a7416af6d37",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    },
+    {
+      "id": "S09",
+      "url": "https://www.lubin.pl/szpitale-i-hospicja/",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:46:36.085813+00:00",
+      "publicationObservationScope": "undatedlocalportalhospitaldirectory;notallcurrentcontracts",
+      "bodyBytes": 116856,
+      "bodySHA256": "ce8dc23c7c4cdedd6a090d01de40fa4f9b4e7daa2823ba16bd31e7f79290ccd9",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    },
+    {
+      "id": "S10",
+      "url": "https://komunikacja.lubin.pl/",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:46:49.481158+00:00",
+      "publicationObservationScope": "currentundatedHTMLJSwrapper",
+      "bodyBytes": 1613,
+      "bodySHA256": "ffe17aee7c9b7e41598669a6e775dba77ceb0b8c3cac5aa1f55fce1b9dccb54e",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    },
+    {
+      "id": "S12",
+      "url": "https://www.mcz.pl/",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:50:12.236044+00:00",
+      "publicationObservationScope": "currentundatedMCZhomepage,many2026andolderlinkheadlines",
+      "bodyBytes": 366665,
+      "bodySHA256": "6848405a63857397601ec2e56a5f7cbed20fb301cc6fefd8a5ed876bdb97ce31",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    },
+    {
+      "id": "S13",
+      "url": "https://www.mcz.pl/pl/uprawnienia-do-bezpatnych-swiadczen-139",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:51:55.853843+00:00",
+      "publicationObservationScope": "undatedproviderfreeentitlementpagewithlegacydocument/stampwording",
+      "bodyBytes": 108093,
+      "bodySHA256": "83c513b6e048dd44d42b8bc63c06ce0e43a35283e5e6a66429c651e7b643aaeb",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    },
+    {
+      "id": "S14",
+      "url": "https://www.mcz.pl/pl/historia-oddziau-2038",
+      "status": 200,
+      "requestAtUTC": "2026-10-17T08:51:59.511742+00:00",
+      "publicationObservationScope": "undatedhistory/currentcapacitypage;explicit1Sep2025clinicconversion",
+      "bodyBytes": 114051,
+      "bodySHA256": "77e16a3df78bdfb5651307625a6715bd83d8915cbb1a95a70c1a64f90f1612ad",
+      "validOriginal": true,
+      "cutoffHistoricalSameBytesAuthenticated": false
+    }
+  ],
+  "sharedSources": [
+    {
+      "id": "EU-MOBILITY",
+      "path": "docs/cci-legal-mobility.md",
+      "matrixLookup": "other_eu_citizen_to_germany",
+      "scope": "Conditional legal route under the specified citizenship assumption."
+    }
+  ],
+  "failedSourceReads": [
+    {
+      "id": "S01",
+      "url": "https://bip.um.lubin.pl/attachments/25756/download",
+      "scope": "TLS failure, no response body"
+    }
+  ],
+  "routingSourceReads": [
+    {
+      "id": "S11",
+      "url": "http://www.mcz.pl/",
+      "scope": "HTTP redirect; separately retrieved HTTPS response is S12."
+    }
+  ],
+  "priorityCompletionReview": {
+    "path": "docs/cci-lubin-priority-review.md",
+    "sha256": "7598821382704661972d986714afabe9a7f0ef1f997afb2a75d9a42a39f2fdde",
+    "fixedInputCommit": "58cd14c3089a19e2a7197dde7f793fda1bd0b59c",
+    "researchFixedInputCommit": "d9b3ebda626cfc7980ac2f54bfe80fdb073c7b5e",
+    "fixedCases": 133,
+    "fixedComplete": 28,
+    "frozenAuthorReportSHA256": "79c4269d6864ef8c881dd0870713254940f49b2897a5bfb2da152cc0e3a4b9b5",
+    "frozenManifestSha256": "a7e580f12e05840f0941cf36824f1b6e9817951a70ecd8763ef3fd99f0d7db51",
+    "frozenFilesVerified": 146,
+    "frozenPayloadBytes": 50452638
+  },
+  "rootScopeReview": {
+    "reviewDate": "2026-12-02",
+    "frozenCaseChecksumsVerified": 133,
+    "sourceManifestSha256": "37979270016a747db6ba96d3a754ece2c1e6b8ea38d83e2cb9f06161b1b3c2d5",
+    "rootNewResearchHTTP": 0,
+    "sourceRetrievalDate": "2026-10-17",
+    "all9031IndependentlyChecked": true,
+    "approximateReferencePoints": 6,
+    "referencePointsNotServiceCoverage": true,
+    "rootPdfTextSelections": {
+      "S03": [1, 2, 3, 24, 26, 27, 35, 52, 53, 54, 55],
+      "S06": [63, 66],
+      "S07": [23, 24, 25, 26, 27, 33, 39, 40]
+    },
+    "rootPdfViewedPhysicalPages": {
+      "S06": [66],
+      "S07": [23, 40]
+    },
+    "rootHtmlExcerptsRead": ["S02", "S05", "S12", "S13", "S14"],
+    "supplierEvidence": "S03 physical pp. 24, 26–27 locate transport checks and the sale of a 50 kg noncompliant batch in Lubin. Consumer outcomes unknown.",
+    "residentialCareAnnualPlacements": {
+      "Ostoja": {
+        "referred": 6,
+        "placed": 5
+      },
+      "otherMunicipalities": {
+        "referred": 9,
+        "placedFromReportingYear": 6
+      },
+      "totalResidentsDuringYear": 103
+    },
+    "annualPlacementDifferencesEqualFullYearWithoutCare": false,
+    "careHours2025": 31673,
+    "careHours2024": 33526,
+    "allServicesCoveredByNFZ": false,
+    "cutoffHistoricalSameBytesAuthenticated": false
+  },
+  "limitations": [
+    "市界、712 平方公里的县、391 平方公里的功能区、区域患者来源和集团多址不可互换。",
+    "供热、食品及住宿援助均有资格和家庭条件；不能推算全体居民净费用或普遍覆盖。",
+    "截至 2025 年报告期发现的医疗供水事项，不能越过证据外推 2026 年结局。",
+    "研究取回日与证据截止日不同；无日期网页不证明截止时文件同版。",
+    "机构服务量及监管合规不能替代临床结局。样本、网页入口和传输失败均不用于排除或排名。"
+  ]
+}

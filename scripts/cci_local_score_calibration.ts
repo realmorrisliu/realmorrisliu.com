@@ -185,6 +185,8 @@ const realCases = [
   "trondheim",
   "warsaw",
   "gottingen",
+  "sassari",
+  "lubin",
 ].map(city =>
   JSON.parse(
     readFileSync(new URL(`../docs/data/cci-local-2026-${city}-case.json`, import.meta.url), "utf8")
@@ -361,6 +363,8 @@ const [
   trondheim,
   warsaw,
   gottingen,
+  sassari,
+  lubin,
 ] = realScores;
 const rankAudit = JSON.parse(
   readFileSync(new URL("../docs/data/cci-local-2026-rank-audit.json", import.meta.url), "utf8")
@@ -4593,6 +4597,29 @@ assert(
       (c: { score: number | null; fullyMeasured: boolean }) => c.score === null && !c.fullyMeasured
     )
 );
+
+for (const [id, scores] of [
+  [1508, sassari],
+  [1001, lubin],
+] as const) {
+  const city = realCases.find(c => c.candidateId === id);
+  const result = total(scores);
+  assert.equal(result.center, null);
+  assert.deepEqual([result.lower, result.upper], city.unresolvedScoreRange);
+  assert.equal(result.lower, city.knownWeightedSubtotal);
+  assert.equal(result.upper - result.lower, city.unknownWeight);
+  assert.equal(city.priorityCompletionReview.sha256, digest(city.priorityCompletionReview.path));
+  assert.equal(city.coverageReview.length, 31);
+  assert(
+    city.coverageReview.every(
+      (r: { score: null; fullyMeasured: boolean }) => r.score === null && !r.fullyMeasured
+    )
+  );
+}
+assert.deepEqual(sassari, { GSS: 60, MED: 40, LON: 60, TEC: 60 });
+assert.deepEqual(total({ ...sassari, MED: 60 }), { center: null, lower: 30, upper: 80 });
+assert.deepEqual(lubin, { ISR: 60, RES: 60, MED: 60, TEC: 60 });
+assert.deepEqual(total({ ...lubin, MED: 40 }), { center: null, lower: 27, upper: 77 });
 
 const gottingenCase = realCases.find(c => c.candidateId === 4083);
 assert.equal(gottingenCase.sourceName, "Göttingen");
