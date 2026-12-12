@@ -63,7 +63,7 @@
 }
 
 .prose pre {
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--color-border);
 }
 
 .prose blockquote {
@@ -79,7 +79,7 @@
 /* Code block syntax highlighting overrides */
 .prose .astro-code {
   background-color: #f8f9fa;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--color-border);
   overflow-x: auto;
   white-space: pre;
 }
@@ -98,7 +98,7 @@
 /* Remove inline code block background */
 .prose :not(pre) > code {
   background-color: #f8f9fa;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--color-border);
   padding: 0.125rem 0.375rem;
   border-radius: 0.25rem;
   font-weight: 400;

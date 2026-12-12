@@ -53,9 +53,9 @@ html {
   --line-height-chinese-loose: 1.85;
 
   /* PDF/Resume specific font sizes */
-  --text-resume-name: 14pt;
-  --text-resume-section: 11pt;
-  --text-resume-heading: 10pt;
-  --text-resume-body: 9pt;
-  --text-resume-meta: 8pt;
+  --text-resume-name: 1.125rem;
+  --text-resume-section: 1rem;
+  --text-resume-heading: 0.875rem;
+  --text-resume-body: 0.75rem;
+  --text-resume-meta: 0.6875rem;
 }
