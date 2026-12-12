@@ -187,7 +187,7 @@
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  margin: 0 0 0.5rem 3.4rem;
+  margin: 0 0 0.5rem 3.5rem;
   gap: 1rem;
 }
 
@@ -282,7 +282,7 @@
   grid-template-columns: 1fr 1fr;
   border-top: 1px solid var(--cci-faint);
   border-bottom: 1px solid var(--cci-faint);
-  padding: 1.4rem 0;
+  padding: 1.5rem 0;
   font-size: var(--cci-type-label);
   font-variant-numeric: lining-nums tabular-nums;
   gap: 0.75rem 2rem;
@@ -302,7 +302,7 @@
   grid-template-columns: 1fr 1fr;
   gap: clamp(2rem, 6vw, 5.5rem);
   border-bottom: 1px solid var(--cci-rule);
-  padding: 2rem 0 2.7rem;
+  padding: 2rem 0 2.5rem;
 }
 
 .cci-control-deck fieldset {
@@ -313,7 +313,7 @@
 }
 
 .cci-control-deck legend {
-  margin-bottom: 0.7rem;
+  margin-bottom: 0.75rem;
   font-size: var(--cci-type-label);
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -333,7 +333,7 @@
   border: 0;
   border-right: 1px solid var(--cci-faint);
   background: #ffffff;
-  padding: 0.7rem;
+  padding: 0.75rem;
   cursor: pointer;
   font-size: var(--cci-type-label);
 }
@@ -394,7 +394,7 @@
 }
 
 .cci-event-impacts p {
-  margin: 0.6rem 0 0;
+  margin: 0.5rem 0 0;
   color: var(--cci-muted);
 }
 
@@ -462,7 +462,7 @@
   border: 1px solid var(--cci-action);
   color: #ffffff !important;
   background: var(--cci-action);
-  padding: 0.65rem 1.2rem;
+  padding: 0.75rem 1.25rem;
   cursor: pointer;
 }
 
@@ -486,7 +486,7 @@
 
 .cci-page :where(th, td) {
   border-bottom: 1px solid var(--cci-rule-light);
-  padding: 0.75rem 0.8rem;
+  padding: 0.75rem;
   vertical-align: top;
 }
 
@@ -522,7 +522,7 @@
 }
 
 .cci-city-table tbody tr:hover {
-  background: #fafafa;
+  background: var(--cci-soft);
 }
 
 .cci-city-table tbody tr[aria-selected="true"] {
@@ -538,7 +538,7 @@
 .cci-check-cell input {
   width: 1rem;
   height: 1rem;
-  margin: 0.12rem 0 0;
+  margin: 0.125rem 0 0;
   accent-color: var(--cci-action);
 }
 
@@ -617,7 +617,7 @@
 }
 
 .cci-city-detail-heading {
-  margin-bottom: 1.9rem;
+  margin-bottom: 2rem;
 }
 
 .cci-city-layout {
@@ -628,7 +628,7 @@
 
 .cci-tabs {
   display: flex;
-  gap: 2.2rem;
+  gap: 2rem;
   border-bottom: 1px solid var(--cci-rule);
 }
 
@@ -636,7 +636,7 @@
   position: relative;
   border: 0;
   background: transparent;
-  padding: 0 0 0.85rem;
+  padding: 0 0 0.75rem;
   cursor: pointer;
 }
 
@@ -683,7 +683,7 @@
 
 .cci-overview-grid dd,
 .cci-source-record dd {
-  margin: 0.35rem 0 0;
+  margin: 0.25rem 0 0;
   font-size: var(--cci-type-label);
 }
 
@@ -701,7 +701,7 @@
 
 .cci-reasons ul {
   margin: 0;
-  padding: 0 0 1.3rem 1.25rem;
+  padding: 0 0 1.25rem 1.25rem;
   color: var(--cci-muted);
 }
 
@@ -710,7 +710,7 @@
   display: grid;
   grid-template-columns: 3rem minmax(13rem, 1fr) 5.5rem 6.5rem 6.5rem;
   align-items: center;
-  column-gap: 0.8rem;
+  column-gap: 0.75rem;
 }
 
 .cci-city-ledger {
@@ -761,9 +761,9 @@
 }
 
 .cci-subpillar-list {
-  margin: 0 0 1.25rem 3.8rem;
+  margin: 0 0 1.25rem 3.75rem;
   border-left: 1px solid var(--cci-rule);
-  padding: 0.2rem 0 0.2rem 1.4rem;
+  padding: 0.25rem 0 0.25rem 1.5rem;
   color: var(--cci-muted);
   font-size: var(--cci-type-label);
 }
@@ -771,9 +771,9 @@
 .cci-subpillar-list ul {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  margin: 0.7rem 0;
+  margin: 0.75rem 0;
   padding-left: 1rem;
-  gap: 0.3rem 1.5rem;
+  gap: 0.25rem 1.5rem;
 }
 
 .cci-subpillar-list p {
@@ -858,7 +858,7 @@
 }
 
 .cci-my-cci h3 {
-  margin: 1.9rem 0 0.4rem;
+  margin: 2rem 0 0.5rem;
   font-family: var(--font-serif);
   font-size: var(--cci-type-title);
   font-weight: 400;
@@ -915,14 +915,14 @@
 }
 
 .cci-reset {
-  margin-top: 0.8rem;
+  margin-top: 0.75rem;
   font-size: var(--cci-type-label);
 }
 
 .cci-personal-result {
   margin-top: 1.5rem;
   border-top: 1px solid var(--cci-rule);
-  padding-top: 1.2rem;
+  padding-top: 1.25rem;
 }
 
 .cci-personal-result h4 {
@@ -933,7 +933,7 @@
 }
 
 .cci-personal-result p {
-  margin: 0.45rem 0 0;
+  margin: 0.5rem 0 0;
   color: var(--cci-muted);
   font-size: var(--cci-type-label);
 }
@@ -945,13 +945,13 @@
   margin-top: 2rem;
   border-top: 1px solid var(--cci-rule);
   border-bottom: 1px solid var(--cci-rule);
-  padding: 1.4rem 0;
+  padding: 1.5rem 0;
 }
 
 .cci-evidence-legend > div {
   display: flex;
   align-items: flex-start;
-  gap: 0.85rem;
+  gap: 0.75rem;
 }
 
 .cci-evidence-legend p {
@@ -975,7 +975,7 @@
   width: 0.9rem;
   height: 0.9rem;
   flex: 0 0 auto;
-  margin-top: 0.15rem;
+  margin-top: 0.125rem;
   border: 1px solid var(--cci-ink);
 }
 
@@ -1002,7 +1002,7 @@
 .cci-method-flow li {
   display: flex;
   min-height: 96px;
-  gap: 0.85rem;
+  gap: 0.75rem;
   padding: 0 2.25rem 0 0.5rem;
 }
 
@@ -1012,7 +1012,7 @@
 }
 
 .cci-method-flow h3 {
-  margin: 0.05rem 0 0.65rem;
+  margin: 0 0 0.75rem;
   font-family: var(--font-serif);
   font-size: var(--cci-type-title);
   font-weight: 400;
@@ -1050,7 +1050,7 @@
 }
 
 .cci-method-split > div > p {
-  margin: 1.3rem 0 0;
+  margin: 1.25rem 0 0;
   color: var(--cci-muted);
   font-size: var(--cci-type-label);
 }
@@ -1064,7 +1064,7 @@
 .cci-scenario-grid h4 {
   margin: 0;
   border-bottom: 1px solid var(--cci-rule);
-  padding-bottom: 0.45rem;
+  padding-bottom: 0.5rem;
   font-family: var(--font-serif);
   font-size: var(--cci-type-body-large);
   font-weight: 400;
@@ -1078,7 +1078,7 @@
 
 .cci-scenario-grid li {
   border-bottom: 1px solid var(--cci-rule-light);
-  padding: 0.45rem 0;
+  padding: 0.5rem 0;
   font-size: var(--cci-type-label);
 }
 
@@ -1092,7 +1092,7 @@
   display: flex;
   min-width: 0;
   flex-direction: column;
-  gap: 0.65rem;
+  gap: 0.75rem;
 }
 
 .cci-confidence-grid span {
@@ -1135,7 +1135,7 @@
 }
 
 .cci-principles p {
-  margin: 1.1rem 0 0;
+  margin: 1rem 0 0;
   font-size: var(--cci-type-label);
 }
 
@@ -1223,7 +1223,7 @@
 
 .cci-checksums dd {
   overflow-wrap: anywhere;
-  margin: 0.35rem 0 0;
+  margin: 0.25rem 0 0;
   font-family: var(--font-mono);
   font-size: var(--cci-type-mono);
 }
@@ -1408,7 +1408,7 @@
   }
 
   .cci-release-rail {
-    gap: 0.7rem;
+    gap: 0.75rem;
   }
 
   .cci-release-rail span:last-child {
@@ -1416,7 +1416,7 @@
   }
 
   .cci-control-deck {
-    gap: 1.6rem;
+    gap: 1.5rem;
   }
 
   .cci-section-heading h2,
@@ -1438,7 +1438,7 @@
   .cci-table-legend,
   .cci-evidence-legend {
     grid-template-columns: 1fr;
-    gap: 0.7rem;
+    gap: 0.75rem;
   }
 
   .cci-table-legend p,
@@ -1450,7 +1450,7 @@
   .cci-ledger-title-row,
   .cci-dimension-row > summary {
     grid-template-columns: 2rem minmax(0, 1fr) 3.5rem 3.5rem 3.6rem;
-    column-gap: 0.3rem;
+    column-gap: 0.25rem;
   }
 
   .cci-ledger-title-row span,
@@ -1486,7 +1486,7 @@
   .cci-evidence-legend > p {
     border-top: 1px solid var(--cci-rule);
     border-left: 0;
-    padding: 0.8rem 0 0;
+    padding: 0.75rem 0 0;
   }
 
   .cci-method-flow {
@@ -1496,7 +1496,7 @@
   .cci-method-flow li {
     min-height: 0;
     border-bottom: 1px solid var(--cci-rule-light);
-    padding: 0.8rem 0;
+    padding: 0.75rem 0;
   }
 
   .cci-principles li {
@@ -1507,7 +1507,7 @@
   .cci-manifest summary {
     align-items: flex-start;
     flex-direction: column;
-    gap: 0.4rem;
+    gap: 0.5rem;
   }
 
   .cci-correction nav {
