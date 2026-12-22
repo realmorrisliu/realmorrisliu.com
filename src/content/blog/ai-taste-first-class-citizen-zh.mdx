@@ -8,6 +8,15 @@ author: "Morris Liu"
 readingTime: 6
 ---
 
+import LanguageSwitcher from "../../components/LanguageSwitcher.astro";
+
+<LanguageSwitcher
+  language={{
+    name: "Read in English",
+    url: "/thoughts/ai-taste-first-class-citizen",
+  }}
+/>
+
 今年早些时候我在[《Human in the End》](/thoughts/human-in-the-end-next-gen-agent-interaction-zh)里写过一个判断：当 Agent 能连续自主跑上几个小时，人类在系统里的位置会从逐步点 approve 的操作者，变成定边界、做验收的 Owner。
 
 那篇讨论的是人机协作的边界。过去大半年自己同时在维护几个 Rust 工具，越往下做越觉得，另一个问题其实更前置：

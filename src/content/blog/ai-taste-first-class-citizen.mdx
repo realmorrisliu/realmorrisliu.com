@@ -1,0 +1,59 @@
+---
+title: "AI Taste: Designing for Low-Friction Agent Invocation and Verification"
+description: "After Human-in-the-End, once agents run autonomously for hours, the bottleneck is often not the model—it's whether your software has AI Taste. Notes from auditing four Rust products against that bar and fixing what came up."
+pubDate: 2026-12-22
+tags: ["ai", "agents", "architecture", "engineering", "thinksmart"]
+featured: false
+author: "Morris Liu"
+readingTime: 6
+---
+
+import LanguageSwitcher from "../../components/LanguageSwitcher.astro";
+
+<LanguageSwitcher
+  language={{
+    name: "阅读中文版",
+    url: "/thoughts/ai-taste-first-class-citizen-zh",
+  }}
+/>
+
+Earlier this year, I wrote [Human in the End](/thoughts/human-in-the-end-next-gen-agent-interaction): once agents can run autonomously for hours, the human shifts from an operator clicking approve on every step to an owner who sets boundaries and verifies outcomes.
+
+That piece was about where humans sit. After spending the last several months maintaining four Rust tools side by side, I ran into a more fundamental problem:
+
+> Going forward, building a product or tool means treating **AI Taste**—whether an agent can invoke it and verify its own work with low friction—as a first-class design constraint, right alongside human UX.
+
+I use the word **taste** deliberately, rather than "MCP support" or "API-friendly." Bolting an MCP server or a few CLI wrappers onto an existing app misses the point. Human UI taste cares about visual hierarchy, intuition, motion, and forgiveness. AI Taste cares about a different set of properties: low entropy, determinism, discoverability, token discipline, and a closed verification loop that works without a human watching the screen.
+
+A lot of designs that feel natural to humans—hiding state behind hover interactions, returning vague prose errors, popping up a native "Save As..." dialog—are high-friction bad taste to an agent.
+
+## Five Checks Worth Putting in a PR Review
+
+If you turn "AI Taste" into concrete criteria you can actually check during code review, I think it comes down to five things:
+
+1. **Semantic parity, no pixel tax.** Your GUI and your agent surfaces (CLI, RPC, MCP, Unix socket, or file-native protocol) should be projections of the same domain model. If an agent has to screenshot the window and run OCR just to figure out what state the app is in, the architecture is already broken.
+2. **Verification matters more than invocation.** Getting an agent to call a command is the easy part; letting it confirm whether the change actually worked is where most of the friction lives. State should be readable and diffable. Errors at the boundary shouldn't be flattened into bare prose—return a stable `error_code` and an actionable `remediation`.
+3. **Token hygiene and progressive disclosure.** Humans scan a screen in parallel; models read linearly and lose attention as context fills up. Default to compact JSON on non-TTY pipes, put hard bounds on every stream and tool output, separate static metadata from hot paths, and don't dump hundreds of schemas during tool discovery.
+4. **Core-enforced, narrowing-only safety boundaries.** Permissions, path allowlists, and domain invariants cannot live only in the GUI. Per-call parameters or nested plans may only intersect and narrow the startup ceiling—never override or widen it. Prefer snapshots, CAS optimistic locking, and atomic writes over modal prompts.
+5. **Docs, schemas, and code stay in sync.** Keep `--help`, JSON schema `enum` constraints, `SKILL.md`, and contract tests updated together so an agent doesn't have to read source code to guess how a command behaves.
+
+## Auditing Four of My Own Products Against That Bar
+
+To test whether these five checks actually catch real bugs, I ran a code-level audit on `main` across four Rust products in completely different domains: a file-native agent runtime (Alan), a deterministic B-Rep CAD tool (Cadio), a value-investing research workbench (M3), and a typeset EPUB/PDF reader (Slowpage).
+
+Going in, I thought we were already pretty far ahead—all four desktop apps had semantic UI bridges, background no-focus-stealing launch modes, and read-only domain file mounts. Reading the code line by line told a different story. Across four unrelated domains, the same four failure modes kept showing up:
+
+- **Errors flattened into prose.** The CAD kernel computed exact geometric conflicts, and the GUI even rendered a refusal card suggesting "halve the fillet radius and retry." At the JSON command boundary, all of that was erased down to a single `"refused"` string. Worse, the docs told agents to branch on `"unsupported"`, a value the codebase never actually returned.
+- **Token accidents invisible to human eyes.** None of these break unit tests, and you rarely notice them visually. An offscreen CAD capture serialized the exact same PNG base64 three times in one MCP response (`image`, `text`, and `structuredContent`). The financial workbench used `Decimal` everywhere to avoid float drift, but never rounded derived display ratios, filling a single company report with dozens of 28-digit strings like `"39.59851880090750176665302934"`. The reader's verification summary had dozens of lines of unrelated host `top` output at the top of the JSON.
+- **Surface drift as soon as features move fast.** New features land in the GUI or CLI first, while MCP, file mounts, and docs fall behind. The reader safely blocked native save dialogs in background mode, but didn't expose an export action with an explicit target path—leaving background agents unable to export notes. The agent runtime's management CLIs lacked `--json`, forcing its own GUI to parse human-readable tables with whitespace splitting. Out of 268 CAD commands, the one missing piece was a read-only query to list face and edge IDs, leaving headless filleting to guess indices.
+- **Single-surface security boundaries and widening by parameter.** This was the sharpest wake-up call. In the CAD tool, starting the server with `--allow <dir>` was supposed to cap filesystem access, yet four separate entry points let the caller pass `allow_paths: ["/"]` in the request body and overwrite the server's allowlist instead of intersecting with it. In the research workbench, the new CLI paths enforced human sign-off strictly, while legacy CLI/MCP write commands still bypassed the gate silently.
+
+## Three Lessons After Cleaning Them Up
+
+After turning those five checks into a shared PR review gate and running a focused cleanup across all four repos, the most useful takeaways came from what broke during review:
+
+**Bypass paths always hide in the entry point you forgot to check.** When tightening the human sign-off gate in the research workbench, the first pass locked down the CLI and MCP write commands. During review, a reviewer spotted another low-level function for moving a company between buckets that skipped the gate—and the desktop semantic bridge called it directly. If an invariant isn't enforced at the lowest shared storage layer, patching individual surfaces will always miss one.
+
+**Display-layer token savings cannot compromise storage precision.** When trimming the 28-digit financial ratios, the first version rounded them right inside the model's serializer. Review immediately caught that this would truncate the cached on-disk reports and break the `1e-12` differential check against raw XBRL filings. The clean fix was to round only at the CLI/MCP display projection layer while keeping disk snapshots and in-memory arithmetic exact.
+
+**Skipping shared protocol types and falling back to hand-written JSON plus mocks throws away the type system.** When wiring CLI commands to the desktop semantic bridge, a zero-UI pure-protocol crate already existed that both sides could have shared. To save time, the CLI hand-built JSON payloads and tested them against a mock socket expecting that same hand-built shape—all tests went green, until comparing against the real server tests revealed the server expected a nested `steps` array rather than flat fields. That wasn't a limitation of testing; it was skipping basic engineering hygiene and leaving a compile-time error for human review.
