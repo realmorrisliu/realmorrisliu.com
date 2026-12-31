@@ -1,0 +1,161 @@
+---
+title: "2026: Doing Less for Agents, Building Tools for People Again"
+description: "Notes on turning 32 and looking back at my thirty-first year: from killing human-facing projects to go all-in on agent runtimes, to finding Plan 9 underneath Alan, and ending the year rebuilding a filing workbench, a book reader, and a 3D CAD tool."
+pubDate: 2026-12-31
+tags: ["agents", "architecture", "rust", "alan", "thinksmart"]
+featured: true
+author: "Morris Liu"
+readingTime: 10
+---
+
+import LanguageSwitcher from "../../components/LanguageSwitcher.astro";
+
+<LanguageSwitcher
+  language={{
+    name: "阅读中文版",
+    url: "/thoughts/2026-year-in-review-zh",
+  }}
+/>
+
+Yesterday was December 30. I turned 32.
+
+Looking back at my `Now` entry from exactly a year ago, I had just turned 31 and divided life roughly into three thirty-year stretches in my head: 1 to 30 for learning and exploring, 31 to 60 for building, and 61 onward for reflecting and passing things on. Stepping into that second stretch already carried a quiet pressure of its own, and on the very same day news broke that Meta had acquired Manus, founded by a schoolmate of mine. Peer anxiety hit me hard around then. I kept wondering whether I was moving too slowly, and whether I was even working on the right things.
+
+All through January I told myself I would sit down and write a 2025 year-end review. Instead I buried myself in code, January slipped into February, and the review became permanently overdue. Today is the last day of 2026. Before the calendar turns, I want to pause and write down, in plain terms, how my thinking about building software and AI agents shifted across my thirty-first year.
+
+## From a General Foundation to a Premature Conclusion
+
+For the first two months of the year, almost all of my energy went into **Marco** at Workus AI.
+
+We had started out building a vertical AI assistant tailored to foreign-trade sales. The deeper I got into the implementation, though, the more convinced I became that single-purpose vertical agents had a low ceiling and turned into tangled code fast. So at the start of the year I tore up the core and rewrote Marco in Rust as a general-purpose runtime foundation: the bottom layer handled only the basic conversation loop and tool execution, while specific business domains like sales, sourcing, or operations became standalone modules you could plug in as needed. One foundation could run several isolated assistants side by side.
+
+Once those boundaries were expressed cleanly in Rust, day-to-day engineering got much smoother. Still, a company system has to serve immediate product constraints, and building Marco kept sparking more experimental ideas that had no business being forced into a production codebase at work.
+
+At the end of February, I started an open-source project called [Alan](https://alanworks.app) and wrote [Human in the End](/thoughts/human-in-the-end-next-gen-agent-interaction). At the time, the default answer for using AI safely was Human-in-the-Loop: pause at every important step and wait for a person to click approve on the screen.
+
+That works fine for a five-minute chat. Once an AI works on its own for hours at a stretch, the model falls apart. First, anyone asked to click approve dozens of times stops reading and starts rubber-stamping, turning safety checks into theater. Second, the AI's speed gets capped by how fast a person watches the screen, and running overnight while you sleep becomes impossible. Worst of all, the roles are backwards: the human gets dragged into policing tiny execution steps ("should it edit this file, should it run this command?") instead of steering the larger direction.
+
+The point I wanted to make in that essay was simple: **people set goals and boundaries, AI runs the process, and people verify and own the result.** Routine, reversible local steps like editing code or running tests can run quietly inside an isolated environment. A person only needs to be pulled back in at irreversible boundaries—sending an email, merging code, or crossing a spending limit. Humans do not disappear; they move from operators watching every keystroke to owners accountable for the outcome.
+
+In March, riding that momentum toward bottom-layer infrastructure, I cleaned house across my side projects. I killed **Kira**, a smart note-taking app I had spent a long time designing, convinced that in an AI-driven world gathering context and connecting memory belonged natively inside the underlying runtime rather than in a standalone notes app for humans. I paused **Sealbox**, my lightweight password and secret tool in Rust, suspecting that how AI manages credentials would look very different from a human vault. The one project I kept pushing was [openrouter-rs](https://github.com/realmorrisliu/openrouter-rs): I finished full coverage of the official endpoints and added a scheduled script that checks official docs so any upstream API change shows up right away, letting it settle into low-maintenance stability.
+
+In my early March `Now` update, I wrote down a line I believed completely at the time: **Don't build tools for humans—build tools for agents.**
+
+Looking back from the end of December, that line was only half right. I spent the last two months of the year overturning the other half myself.
+
+## Walking Away from a Premise I Couldn't Buy, and a Summer Without a Fix
+
+Before getting into how my technical thinking turned later in the year, it helps to record a few shifts at work and at home across the middle months. Most of what I now believe about software boundaries was worked out inside those concrete choices.
+
+On March 20, I left Workus AI and took roughly a month off to let old tension drain out of my system. My wife and I also bought folding bikes: an **Aceoffix D10** for me and a **Brompton C Line** for her, and I started riding six or seven kilometers each way to work.
+
+On April 17, I joined DreamNum to explore how AI could work with spreadsheets around their open-source project [Univer](https://github.com/dream-num/univer). What drew me in was not tweaking spreadsheet UI for human clicks. Spreadsheets hold dense formula dependencies and implicit intent, and asking a language model to edit them through raw Python scripts is surprisingly fragile, so I spent my time designing a representation format tailored for AI to read and modify workbooks reliably.
+
+That chapter lasted only until July. The company's focus shifted from spreadsheets toward bundling spreadsheets, documents, and slides into a full office suite. Expanding the product line was fine; the premise was not. The new document and slide products were expected to stay consistent at their core with Microsoft **Word** and **PowerPoint**.
+
+From first principles, I could not talk myself into accepting that constraint. It felt like asking Nokia to build a smartphone while insisting that it still behave like a keypad Nokia phone. You might build a nicer replica of the old world that way, but you will not find the shape of the next one. To me, content and meaning should be the real source of truth, while a Word document or a slide deck is just a visual layout generated when you need to present it; compatibility with legacy formats belongs at the import and export step, not at the center of the product. Once I saw that the disagreement sat at the root, making the decision felt easy, and leaving mostly brought relief.
+
+In July I returned to **EverCraft** (formerly EverXYZ) as CTO, going back to CAD and computer graphics after years in that space. Even though it was a familiar company, both the product direction and the technical foundation needed to be reinvented, so it felt much closer to starting over. This time I deliberately kept the team tiny, made up only of people who could dig straight into hard geometry and graphics problems and take direct ownership of what shipped. Rather than hiring twenty people and losing half our week to alignment meetings, I wanted a few people who understood the problem deeply. The pace was brutal, though. We rewrote the entire system from scratch in roughly a month, and it came out noticeably cleaner than what it replaced. After a September sprint where I was still at my desk around midnight most nights, things finally settled into a sustainable rhythm in autumn.
+
+All through April to August, something much heavier hung over home life.
+
+In April, **Jimmy**, our cat of seven and a half years, was diagnosed with pancreatic cancer. It was aggressive and essentially incurable. For months after his surgery, daily life revolved around giving him medicine, cleaning up around the house, and watching how he held up. The hardest part was that his appetite stayed strong the entire time. Watching him eat looked just like ordinary life, even as his weight fell from 5.2 kilograms before he got sick to 2.8 kilograms in July, and finally down to 2.3 kilograms.
+
+**Jimmy died on August 1st, at noon.**
+
+Write code long enough and you pick up an illusion that every problem has a faulty line somewhere if you just trace it carefully enough. Those months with Jimmy forced me to accept that some things in life simply have no fix: no error message, no retry loop, nothing to do except stay with him while he grew lighter day by day. In mid-August I built a small desktop app named **Jimmy**, modeling a pixel cat from his photos to wander around my screen. It was never meant to be a serious product. I mostly just wanted something of him that still moved.
+
+After Jimmy passed, the apartment slowly took on a different shape. In September I put a Pierre Jeanneret-style cabinet in the living room, set up an **Audio-Technica AT-LP70X** turntable with a **Marshall Woburn III** speaker, and later added a standalone CD player. What started as an empty shelf filled up across October and November as parcels arrived from iMusic in Denmark, growing to 18 vinyl records and over a dozen CDs, from Daft Punk, David Tao, Sheena Ringo, and ZUTOMAYO to four Michael Jackson records I unwrapped in November. Lately, _Off the Wall_ goes on the platter more than anything else. Walking over to drop the needle or slide a disc into the tray made listening to music tactile and deliberate again.
+
+We brought green things back into the living room too. After the corkscrew willow branches I kept in water in September turned moldy and had to be thrown out, I bought proper potted plants in October: the _Abarema clypearia_ has grown taller, the begonia's leaves have thickened nicely, and best of all, a small sweet osmanthus from Sam's Club put out clusters of buds near year's end so the whole living room smells of osmanthus when you walk in. During the early October holiday my wife and I drove a big loop across Guangxi, skipping familiar Guilin and Yangshuo for Wuzhou, Liuzhou, Hechi, Nanning, Chongzuo, and Yulin—eating rice noodles and drinking milk tea almost every day through the first few cities, then winding through caves and visiting Detian Waterfall along the Vietnam border in Hechi and Chongzuo. Once cooler weather arrived I stopped riding the D10 to work every day (though one weekend ride along the Shiyan Lake Greenway made me genuinely happy), switching instead to strength workouts at the office and evening walks after work, and finishing both _Poor Charlie's Almanack_ and _Guns, Germs, and Steel_ in the evenings.
+
+Those small, tangible routines at home held the rest of life steady outside the long hours of writing code 🐶.
+
+## Doing Less for Agents: Putting New Problems Back into Old Rules
+
+Once I draw a clean line between my day job at EverCraft and my own experiments after hours, the main thread of my spare time in the second half of the year was still **Alan**.
+
+Back in May, I actually built a desktop terminal app called **Alan for macOS**, and for a stretch it replaced Warp as the terminal I lived in every day. I happened to be reading _Thinking, Fast and Slow_ around then, and started wondering how to give Alan both quick intuitive reactions and slower, deliberate reasoning when a hard problem warranted it.
+
+By mid-year, though, as I tried pushing plugins, small apps, and different UI surfaces onto Alan at the same time, the code felt increasingly awkward. Building a custom terminal shell mixed window layout, command-line UX, and core AI behavior together until it was hard to tell which layer owned a bug. Worse, every new interface or tool seemed to demand its own custom integration API, and the glue kept thickening.
+
+Stepping back, maintaining a terminal wrapper was a distraction from what I actually cared about, so I deleted `Alan for macOS` outright and let Alan run inside any ordinary terminal window. Dropping all that code cleared my head immediately. From there I went digging back through Unix ideas I had always admired and landed on **Plan 9**, a decades-old operating system—the shift I wrote about in November in [Agent as a Filesystem: Why Alan Became alan9](/thoughts/why-alan-became-alan9).
+
+Plan 9's central idea is famous: **everything is a file**.
+
+Placed next to modern language models, that old idea fits almost too naturally. Strip away the mystique and a language model is a program that takes text in and writes text out, which is no different from reading and writing a text file on a computer. Following that thread, I rebuilt Alan's foundation into **`alan9`**: every running AI assistant is just an ordinary program in the system, and its memory, available tools, and readable materials sit in front of it like regular folders. Mount a folder for it and it can see and work with what is inside; leave a folder unmounted and, as far as that program is concerned, it does not exist.
+
+Once that clicked, neither the Turing machine picture from February nor the fast-and-slow thinking idea from May had to be discarded. Instead, they fit into the exact same picture:
+
+Outside the program, mounted folders handle territory and coordination: who gets to read which material and how programs pass work to one another all follow plain file rules, with no need to invent a sprawling central manager. Inside the program, it steps forward along a recorded tape like a Turing machine, writing each step down into durable local logs so an interrupted job can pick up cleanly without relying on messy chat transcripts. Fast and slow thinking do not need separate identities either: anything a few lines of ordinary code can settle never bothers a model; quick classification or picking among options runs a lightweight judgment step (used strictly as supporting evidence, never as permission to act); only genuinely complex tasks escalate to full model planning and generation.
+
+Coming full circle, my biggest takeaway has been subtraction: **the more seriously you borrow operating-system ideas that have survived for decades, the fewer fashionable new concepts you have to invent for AI.** Most of the grand-sounding buzzwords floating around turn out, once you peel them back, to be specializations of context engineering from one particular angle—nothing special.
+
+By late December, Alan's longer-term horizon came into sharper focus too. I want it to have the "modify it while you use it" feel of early Emacs: when a step in your daily work feels clumsy, you shouldn't have to leave what you're doing and hunt through a codebase; you should be able to trace the output in front of you straight back to the small rule or program responsible, tweak it on the spot, compare results, and eventually make Alan the most natural place to build Alan itself.
+
+## Correcting My March Self: Why I Ended the Year Rebuilding Three Apps
+
+For a few days after returning from our Guangxi road trip in early October, my attention felt scattered, and I wrote in `Now` that I felt oddly resistant to making plans.
+
+Five days later, fresh off finishing _Poor Charlie's Almanack_ and wanting a local research tool of my own for reading US company filings, I started **M3** on October 15. Working through long annual reports and books soon made me wish for a well-typeset reader where I could pull Alan into a margin question without losing my place, so at the start of November I opened **Slowpage**. Both macOS apps were written in Rust on Longbridge's NSH framework, and after tripping over the same UI and AI-control friction twice, I extracted their shared UI foundation into **[nsh-ui-sdk](https://github.com/realmorrisliu/nsh-ui-sdk)** in early December. On December 9 I open-sourced **[Cadio](https://usecad.io)**, a pure-Rust 3D mechanical CAD system. Starting at the end of November, I gathered those projects alongside Alan under **[ThinkSmart Systems](https://github.com/thinksmart-systems)**.
+
+Seeing all of them sitting on my desktop at once made me laugh at myself a little. Back in March I had declared, with complete conviction, "don't build tools for humans." Yet in the final two months of the year I rebuilt three unapologetically human-facing desktop apps: an investment research workbench, a book reader, and a 3D CAD system.
+
+That turned out to be the biggest correction I made to my own thinking all year.
+
+Killing Kira in March was still the right call, because wrapping a thin notes shell around a chat box wasn't going anywhere. Where I overreached was concluding that we only needed back-end AI plumbing from here on out, and no longer needed interfaces built for people. A chat box can talk about anything, yet when you are inspecting a 3D mechanical assembly, combing through years of 10-K filings, or settling in with a long book, nothing replaces a dedicated, thoughtfully built interface.
+
+What needed reinventing wasn't getting rid of human interfaces. It was drawing a hard, honest division of labor inside software between **ordinary code, AI, and the person**. Across the apps I built late this year, that came down to three plain rules.
+
+**First, deterministic code owns the math and the source text, AI argues the other side, and the person makes the call and keeps the disagreement.**
+
+Early on, the [M3](https://github.com/thinksmart-systems/m3) repository actually held an experimental quantitative trend-trading prototype. Once I knew what I really wanted to build, I archived that quant code in place as a reminder of a dead end, and set one non-negotiable rule for M3: **language models never touch accounting arithmetic.** Revenue, return on invested capital, strict owner earnings after stock-based compensation, and share dilution are all extracted directly from primary SEC filings by plain Rust code and computed with exact decimals, every figure traceable back to its filing, with zero mental math or guesswork from a model.
+
+What does embedded Alan do inside M3, then? Its job is to poke holes and argue the other side. Say I am reading a retailer's annual report in [Slowpage](https://github.com/thinksmart-systems/slowpage), notice membership fee revenue climbed, and jot a question in the margin: "Did renewal rates among existing members go up?" The reader passes that note along with the surrounding paragraphs to Alan. Later, if I write in M3 that rising fee revenue proves stronger customer loyalty, Alan might push back: the company opened quite a few new stores this year—could new members from store expansion explain all of the increase? The point isn't to let AI hand down a verdict. M3 stores my signed judgment right beside Alan's objection so I can check both against next year's filing. And the app is strictly for research and paper tracking, with zero brokerage integrations, cutting off any temptation to let AI place trades on a person's behalf.
+
+**Second, often the best work an AI can do is leave behind ordinary code that never needs to call AI again.**
+
+This stood out immediately while building [Cadio](https://usecad.io). In Cadio, you can shape a 3D part visually in the window or express its dimensions directly in Rust code. Take a concrete example: a motor pilot 22 mm across will not fit into a 21 mm mounting hole, and leaving 0.20 mm of clearance on each side calls for a 22.4 mm bore. Ask an AI to fix the part and it could take the shortcut of typing the fixed number `22.4`. Instead, in Cadio's example, it leaves behind the dimensional rule:
+
+```rust
+let clearance = 0.20;
+let bore = pilot + 2.0 * clearance;
+```
+
+along with automated fit checks across 16, 22, and 30 mm motors. For the 22 mm motor sitting on the desk today, both edits cut the exact same plate. Hand that file to a teammate who never saw the chat history and swap in a 30 mm motor, though, and the hardcoded `22.4` fails immediately—whereas the version with the rule and checks takes a new parameter, runs its tests from the command line, and is ready to machine without waking up a language model ever again.
+
+**Third, don't make AI squint at screenshots to guess buttons—treat "pleasant for AI to use" as seriously as human UI design.**
+
+A popular way to let AI drive desktop apps right now is taking screenshots of the window, running text recognition, and simulating mouse clicks at pixel coordinates. It is slow and brittle. Building these desktop apps, I skipped that path entirely and extracted **[nsh-ui-sdk](https://github.com/realmorrisliu/nsh-ui-sdk)**: the buttons a person sees in the window and the background channel exposed to AI sit on top of the exact same underlying state. AI doesn't guess pixels from screenshots; it queries which actions are currently available and what parameters they accept, while password fields mask themselves automatically and high-risk actions block until a person confirms in the window.
+
+In late December I took that yardstick—whether an app is genuinely low-friction for AI to call and verify, which I called **[AI Taste](/thoughts/ai-taste-first-class-citizen)** in a separate post—and audited all four of my codebases line by line. Before looking, I assumed my own apps were already in decent shape. Instead I turned up a pile of bugs that passed every unit test and never bothered human eyes: a failed edge fillet where the GUI knew enough to suggest halving the radius, yet returned a bare `"refused"` string to AI so it had to guess blindly; financial ratios calculated to 28 decimal places for accuracy and then dumped unrounded straight into model context; even a bug where a startup folder restriction could be overridden instead of narrowed by a per-call argument. Cleaning all of that up left me certain that software taste now has two halves: alongside how an interface feels to a human hand and eye, we have to care about clear structured errors with repair hints, keeping garbage out of context windows, and enforcing safety limits at the lowest storage boundary.
+
+## How I Actually Write Code with AI
+
+At this point a fair practical question comes up: with a full-time CTO job at EverCraft during the day, how does one person push Alan, Cadio, M3, Slowpage, and `nsh-ui-sdk` forward on nights and weekends (Alan alone saw more than 2,500 commits this year, and Cadio crossed 500 in its first month open-sourced)?
+
+The obvious answer is leaning heavily on AI to write code. The real change in my own workflow this year, though, was moving away from **writing longer instruction files pleading with models to follow rules**, and turning those rules into **automated checks that block a commit whenever they fail**.
+
+Early on, I tried listing every coding convention inside project docs, reminding the AI not to do this or that. Heavy daily use exposed the flaw quickly: prose instructions alone never hold. Let a conversation run long, or open a fresh task window, and rules explained twenty minutes ago vanish from view while the codebase drifts toward a mess. The only thing that never forgets is an automated check that runs before any commit lands.
+
+All of my active repositories now enforce roughly the same hard checks:
+
+Every source file has a strict line ceiling (just over a thousand lines), and existing files are only allowed to shrink, forcing AI to clean up repetitive old code before squeezing new features in. Core accounting and geometry modules are barred from importing any windowing or UI libraries—add one by mistake and the check fails immediately. Production code is forbidden from using lazy crash-on-error shortcuts. Desktop UI verification runs quietly in the background through the semantic channel rather than popping windows up and stealing my mouse focus. And before anything merges, I split the AI writing the patch from the AI reviewing it: the reviewer gets read-only access and runs on a model from a different provider specifically to poke holes, and nothing lands on `main` until both checks pass.
+
+Once those hard gates were in place, I spent far less energy hovering over individual lines as they were written. My actual routine began to resemble what I had hoped for back in February: spend my own attention defining the problem and the red lines up front, then review structure and verification evidence at the end.
+
+Two smaller shifts near the end of the year are worth noting too. First, in daily coding I have found the Gemini 4 models remarkably capable lately, and I am gradually moving my main workload from GPT over to Gemini. Second, and much more satisfying to me: since late November, a large share of my everyday coding has been running on Alan itself, and **most new work on Alan is now built through Alan**. Watching a tool I started from an empty repository in February take over its own iteration feels more reassuring than any benchmark chart.
+
+## What Is Still Unfinished, and What I Haven't Figured Out Yet
+
+Lining the year up like this makes the arc look tidy, though in truth everything on my desk is still far from where I want it to be. Some ideas we only just worked out are half-built, and plenty of smaller questions remain open.
+
+When I wrote the `alan9` post in November, for instance, I was still stuck on how much friction strict folder mounting caused in casual use: requiring every directory to be mounted by hand kept things safe, yet made quick everyday tasks annoying enough that a frustrated user might be tempted to mount their entire home folder at once, exposing SSH keys and browser cookies along with it. By late December we finally worked out a layered answer that separates "seeing what is around" from "actually changing things": the coordinating main agent gets a read-only view of the workstation by default, while the underlying layer blocks keys, passwords, and private folders outright and tags sensitive reads so they cannot leak outward; actual code edits and builds are handed off to isolated subtasks that can request temporary read-only access to sibling material when needed; and foreground help like glancing at the active screen or selected text is revoked the instant the task finishes or the screen locks. The first stage of that design landed right before year-end, leaving the standalone VM workstation and cross-device access for next year.
+
+Where I am genuinely still undecided is how tightly the apps on top should connect. How much automatic plumbing do Slowpage and M3 really need between them? Half the time I suspect complex background syncing is unnecessary, and that a durable link from a research note back to the exact filing paragraph—one that still opens two years later—might be plenty. Beyond that, the interfaces and interaction details across all of these desktop apps still have plenty of rough edges that only patient use will smooth out.
+
+So my actual plan for 2027 is straightforward: stop opening new fronts, take Alan, M3, Slowpage, and Cadio one by one, finish the unglamorous edges, and get them to proper public releases that I enjoy relying on every day.
+
+Writing this brings back that restless evening a year ago when I had just turned 31. Claiming that peer anxiety has vanished completely would be a lie. After a year of building like this, though, I spend far less energy looking sideways and measuring my own pace against someone else's timeline. Everything sitting in front of me is still early—six months from now I may well tear down and redo parts of it again—but every piece of it is something I believe in from first principles and am glad to spend the next few years building properly.
+
+As an ending to thirty-one, that feels like enough.
